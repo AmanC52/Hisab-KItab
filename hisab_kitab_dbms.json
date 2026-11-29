@@ -1,11 +1,11 @@
-{
+﻿{
   "metadata": {
     "dbName": "hisab_kitab_dbms",
-    "version": "2.0.0",
-    "createdAt": "2026-11-24T03:17:39.816Z",
-    "lastModified": "2026-11-24T03:17:39.817Z",
+    "version": "2.1.0",
+    "createdAt": "2026-11-24T04:22:21.783Z",
+    "lastModified": "2026-11-24T04:24:06.176Z",
     "totalCustomers": 3,
-    "totalTransactions": 8
+    "totalTransactions": 10
   },
   "tables": {
     "customers": [
@@ -13,11 +13,11 @@
         "id": "cust_brother",
         "name": "Bhai (Brother)",
         "phone": "9876543210",
-        "note": "Opening credit ₹50k, he takes cash when needed",
+        "note": "Opening credit â‚¹50k, he takes cash when needed",
         "openingBalance": 50000,
         "openingBalanceType": "credit",
-        "createdAt": 1794626259816,
-        "updatedAt": 1795490259816
+        "createdAt": 1794630141794,
+        "updatedAt": 1795494141794
       },
       {
         "id": "cust_ramesh",
@@ -26,8 +26,8 @@
         "note": "Ghar ka ration saman",
         "openingBalance": 5000,
         "openingBalanceType": "debit",
-        "createdAt": 1794194259816,
-        "updatedAt": 1795490259817
+        "createdAt": 1794198141794,
+        "updatedAt": 1795494141794
       },
       {
         "id": "cust_pooja",
@@ -36,8 +36,8 @@
         "note": "Tailoring & clothes order",
         "openingBalance": 0,
         "openingBalanceType": "credit",
-        "createdAt": 1795317459817,
-        "updatedAt": 1795490259817
+        "createdAt": 1795321341794,
+        "updatedAt": 1795494141794
       }
     ],
     "transactions": [
@@ -48,7 +48,6 @@
         "amount": 50,
         "date": "2026-11-19",
         "desc": "Chai aur nashta",
-        "paymentMode": "Cash",
         "createdAt": 1
       },
       {
@@ -58,7 +57,6 @@
         "amount": 1000,
         "date": "2026-11-21",
         "desc": "Bike repair & service",
-        "paymentMode": "UPI",
         "createdAt": 2
       },
       {
@@ -68,7 +66,6 @@
         "amount": 2000,
         "date": "2026-11-23",
         "desc": "Grocery & petrol",
-        "paymentMode": "Cash",
         "createdAt": 3
       },
       {
@@ -78,7 +75,6 @@
         "amount": 1500,
         "date": "2026-11-24",
         "desc": "Mobile recharge & shopping",
-        "paymentMode": "Online",
         "createdAt": 4
       },
       {
@@ -88,7 +84,6 @@
         "amount": 3000,
         "date": "2026-11-21",
         "desc": "Cash jama kiya",
-        "paymentMode": "Cash",
         "createdAt": 5
       },
       {
@@ -98,7 +93,6 @@
         "amount": 1200,
         "date": "2026-11-24",
         "desc": "Atta, tel & masale",
-        "paymentMode": "Udhar",
         "createdAt": 6
       },
       {
@@ -108,7 +102,6 @@
         "amount": 10000,
         "date": "2026-11-19",
         "desc": "Advance payment mila",
-        "paymentMode": "Bank Transfer",
         "createdAt": 7
       },
       {
@@ -118,29 +111,58 @@
         "amount": 10000,
         "date": "2026-11-24",
         "desc": "Saman deliver kiya (Hisab Barabar)",
-        "paymentMode": "Cash",
         "createdAt": 8
+      },
+      {
+        "id": "hk_mwu6weij_ja8aaai",
+        "customerId": "cust_brother",
+        "type": "credit",
+        "amount": 1000,
+        "date": "2026-11-24",
+        "desc": "gadi",
+        "createdAt": 1795494219643,
+        "updatedAt": 1795494219643
+      },
+      {
+        "id": "hk_mwu6wyzk_gq9dogs",
+        "customerId": "cust_brother",
+        "type": "debit",
+        "amount": 100,
+        "date": "2026-11-24",
+        "desc": "kharch",
+        "createdAt": 1795494246176,
+        "updatedAt": 1795494246176
       }
     ],
     "audit_logs": [
       {
-        "id": "hk_mwu4jj3d_er38l9v",
+        "id": "hk_mwu6wyzk_ub34lwd",
+        "action": "TRANSACTION_CREATE",
+        "details": "Added debit â‚¹100 for Bhai (Brother)",
+        "timestamp": "2026-11-24T04:24:06.176Z"
+      },
+      {
+        "id": "hk_mwu6weij_on9j3pa",
+        "action": "TRANSACTION_CREATE",
+        "details": "Added credit â‚¹1000 for Bhai (Brother)",
+        "timestamp": "2026-11-24T04:23:39.643Z"
+      },
+      {
+        "id": "hk_mwu6uqg3_io9dzf0",
         "action": "DB_SEED",
         "details": "Fresh database initialized with sample customer records",
-        "timestamp": "2026-11-24T03:17:39.817Z"
+        "timestamp": "2026-11-24T04:22:21.795Z"
       }
     ],
     "settings": {
       "theme": "light",
       "currency": "INR",
-      "currencySymbol": "₹",
+      "currencySymbol": "â‚¹",
       "accounting": {
         "creditSign": 1,
         "debitSign": -1,
         "positiveIsOwe": true
-      },
-      "autoBackupIntervalDays": 7,
-      "lastBackupDate": null
+      }
     }
   }
 }

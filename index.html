@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hi" data-theme="light">
+<html lang="hi" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -8,78 +8,97 @@
   <link rel="apple-touch-icon" href="icon.png">
   <style>
     /* ==========================================================================
-       CSS Variables & Theme Definitions (Light & Dark Mode)
+       STITCH DESIGN SYSTEM: Deep Obsidian Dark Mode & Emerald/Crimson Palette
        ========================================================================== */
     :root {
-      --bg-page: #f8fafc;
-      --bg-card: #ffffff;
-      --bg-input: #ffffff;
-      --bg-card-hover: #f1f5f9;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --text-light: #94a3b8;
-      --border-color: #e2e8f0;
-      --border-focus: #2563eb;
+      /* Dark Mode (Default - Stitch Design) */
+      --bg-page: #0B0F19;
+      --bg-surface: #111827;
+      --bg-card: #131B2E;
+      --bg-card-elevated: #192338;
+      --bg-input: #0F1624;
+      --bg-hover: #1E293B;
 
-      /* Credit / Green (I received / I owe them) */
-      --green-main: #16a34a;
-      --green-bg: #ecfdf5;
-      --green-border: #a7f3d0;
-      --green-text: #065f46;
+      --text-main: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --text-dim: #64748B;
 
-      /* Debit / Red (They took / They owe me) */
-      --red-main: #dc2626;
-      --red-bg: #fef2f2;
-      --red-border: #fecaca;
-      --red-text: #991b1b;
+      --border-subtle: #1E293B;
+      --border-card: #233044;
+      --border-focus: #10B981;
 
-      /* Brand Accents */
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --primary-bg: #eff6ff;
-      --primary-text: #1e40af;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
-      --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.08), 0 2px 4px -2px rgba(0,0,0,0.04);
-      --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -4px rgba(0,0,0,0.03);
-      --radius: 12px;
-      --radius-sm: 8px;
+      /* Emerald Green (Credit / Positive / I Owe Them) */
+      --emerald: #10B981;
+      --emerald-hover: #059669;
+      --emerald-bg: rgba(16, 185, 129, 0.12);
+      --emerald-border: rgba(16, 185, 129, 0.35);
+      --emerald-text: #34D399;
+
+      /* Crimson Red (Debit / Negative / They Owe Me) */
+      --crimson: #EF4444;
+      --crimson-hover: #DC2626;
+      --crimson-bg: rgba(239, 68, 68, 0.12);
+      --crimson-border: rgba(239, 68, 68, 0.35);
+      --crimson-text: #F87171;
+
+      /* Accent Blue / Indigo */
+      --accent: #3B82F6;
+      --accent-bg: rgba(59, 130, 246, 0.12);
+      --accent-border: rgba(59, 130, 246, 0.3);
+
+      --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.6);
+      --radius: 16px;
+      --radius-md: 12px;
+      --radius-sm: 10px;
     }
 
-    [data-theme="dark"] {
-      --bg-page: #0b0f19;
-      --bg-card: #161f30;
-      --bg-input: #1e293b;
-      --bg-card-hover: #1f2b42;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-light: #64748b;
-      --border-color: #27354f;
-      --border-focus: #3b82f6;
+    [data-theme="light"] {
+      --bg-page: #F1F5F9;
+      --bg-surface: #FFFFFF;
+      --bg-card: #FFFFFF;
+      --bg-card-elevated: #F8FAFC;
+      --bg-input: #F8FAFC;
+      --bg-hover: #F1F5F9;
 
-      --green-main: #22c55e;
-      --green-bg: #064e3b33;
-      --green-border: #065f46;
-      --green-text: #4ade80;
+      --text-main: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --text-dim: #94A3B8;
 
-      --red-main: #ef4444;
-      --red-bg: #7f1d1d33;
-      --red-border: #991b1b;
-      --red-text: #f87171;
+      --border-subtle: #E2E8F0;
+      --border-card: #E2E8F0;
+      --border-focus: #10B981;
 
-      --primary: #3b82f6;
-      --primary-hover: #60a5fa;
-      --primary-bg: #1e3a8a33;
-      --primary-text: #93c5fd;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-      --shadow-md: 0 4px 8px rgba(0,0,0,0.4);
-      --shadow-lg: 0 12px 20px rgba(0,0,0,0.5);
+      --emerald: #059669;
+      --emerald-hover: #047857;
+      --emerald-bg: #ECFDF5;
+      --emerald-border: #A7F3D0;
+      --emerald-text: #065F46;
+
+      --crimson: #DC2626;
+      --crimson-hover: #B91C1C;
+      --crimson-bg: #FEF2F2;
+      --crimson-border: #FECACA;
+      --crimson-text: #991B1B;
+
+      --accent: #2563EB;
+      --accent-bg: #EFF6FF;
+      --accent-border: #BFDBFE;
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
     }
 
+    /* Reset & Typography */
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: 'Google Sans Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Noto Sans Devanagari', sans-serif;
     }
 
     body {
@@ -87,10 +106,17 @@
       color: var(--text-main);
       line-height: 1.5;
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      padding-bottom: 92px; /* Space for sticky bottom nav/bar */
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
     }
 
     button, input, select, textarea {
@@ -102,34 +128,37 @@
     button {
       cursor: pointer;
       border: none;
-      transition: all 0.15s ease;
+      transition: all 0.16s ease;
     }
 
-    .container {
-      max-width: 1140px;
+    /* Container */
+    .app-shell {
+      max-width: 960px;
       margin: 0 auto;
-      padding: 16px 20px;
+      padding: 16px 16px 24px;
       width: 100%;
     }
 
-    /* App Header */
-    .app-header {
-      background-color: var(--bg-card);
-      border-bottom: 1px solid var(--border-color);
+    /* ==========================================================================
+       Top App Header
+       ========================================================================== */
+    .top-header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
       position: sticky;
       top: 0;
       z-index: 40;
-      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(12px);
     }
 
-    .header-content {
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      padding: 12px 20px;
-      max-width: 1140px;
-      margin: 0 auto;
+      gap: 12px;
     }
 
     .brand {
@@ -140,609 +169,806 @@
       color: inherit;
     }
 
-    .brand-icon {
-      width: 42px;
-      height: 42px;
-      background: linear-gradient(135deg, #1e40af, #2563eb);
-      color: #fff;
-      border-radius: 10px;
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #065F46, #10B981);
+      color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
-      font-size: 1.4rem;
-      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
-      position: relative;
-    }
-
-    .brand-icon::after {
-      content: '';
-      position: absolute;
-      bottom: 4px;
-      left: 12px;
-      right: 12px;
-      height: 3px;
-      border-radius: 2px;
-      background: linear-gradient(90deg, #22c55e 50%, #ef4444 50%);
-    }
-
-    .brand-title {
       font-size: 1.35rem;
       font-weight: 800;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
     }
 
-    .brand-subtitle {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      font-weight: 500;
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
       display: flex;
       align-items: center;
       gap: 6px;
     }
 
-    .dbms-badge {
+    .brand-text .subtitle {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 3px;
-      padding: 1px 6px;
-      background-color: var(--primary-bg);
-      color: var(--primary);
-      border-radius: 4px;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background-color: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-text);
       font-size: 0.68rem;
       font-weight: 700;
-      text-transform: uppercase;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--emerald);
     }
 
     .header-actions {
       display: flex;
       align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
-    /* Buttons */
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .icon-btn:hover {
+      background-color: var(--bg-hover);
+      color: var(--text-main);
+      border-color: var(--emerald-border);
+    }
+
+    /* Sample Notice Banner */
+    .sample-banner {
+      background-color: rgba(245, 158, 11, 0.12);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.3);
+      color: #FBBF24;
+      padding: 8px 16px;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    [data-theme="light"] .sample-banner {
+      background-color: #FEF3C7;
+      color: #92400E;
+    }
+
+    /* ==========================================================================
+       Buttons
+       ========================================================================== */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 9px 16px;
+      gap: 8px;
+      padding: 10px 16px;
       border-radius: var(--radius-sm);
       font-weight: 600;
       font-size: 0.92rem;
-      text-decoration: none;
       white-space: nowrap;
     }
 
-    .btn-sm {
-      padding: 6px 12px;
-      font-size: 0.85rem;
-    }
+    .btn-sm { padding: 7px 12px; font-size: 0.84rem; }
+    .btn-block { width: 100%; padding: 13px 18px; font-size: 1rem; border-radius: var(--radius-md); }
 
-    .btn-lg {
-      padding: 12px 22px;
-      font-size: 1rem;
-      border-radius: var(--radius);
+    .btn-emerald {
+      background-color: var(--emerald);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
     }
+    .btn-emerald:hover { background-color: var(--emerald-hover); transform: translateY(-1px); }
 
-    .btn-primary {
-      background-color: var(--primary);
-      color: #ffffff;
+    .btn-crimson {
+      background-color: var(--crimson);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
     }
-    .btn-primary:hover {
-      background-color: var(--primary-hover);
-      box-shadow: var(--shadow-sm);
-    }
+    .btn-crimson:hover { background-color: var(--crimson-hover); transform: translateY(-1px); }
 
-    .btn-secondary {
+    .btn-outline {
       background-color: var(--bg-card);
       color: var(--text-main);
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border-card);
     }
-    .btn-secondary:hover {
-      background-color: var(--bg-card-hover);
-      border-color: var(--text-muted);
+    .btn-outline:hover { background-color: var(--bg-hover); }
+
+    /* ==========================================================================
+       Views
+       ========================================================================== */
+    .view-section { display: none; }
+    .view-section.active { display: block; animation: fadeIn 0.18s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    .btn-green {
-      background-color: var(--green-main);
-      color: #ffffff;
-    }
-    .btn-green:hover { opacity: 0.92; }
-
-    .btn-red {
-      background-color: var(--red-main);
-      color: #ffffff;
-    }
-    .btn-red:hover { opacity: 0.92; }
-
-    .btn-icon {
-      width: 38px;
-      height: 38px;
-      padding: 0;
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      color: var(--text-main);
-    }
-    .btn-icon:hover {
-      background-color: var(--bg-card-hover);
-      color: var(--primary);
-    }
-
-    /* Sample Banner */
-    .sample-banner {
-      background-color: #fef3c7;
-      border-bottom: 1px solid #fde68a;
-      color: #92400e;
-      padding: 10px 20px;
-      font-size: 0.88rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    [data-theme="dark"] .sample-banner {
-      background-color: #78350f33;
-      border-bottom-color: #78350f;
-      color: #fde68a;
-    }
-
-    /* Top Dashboard Stats Grid */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .stat-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
+    /* ==========================================================================
+       HOME SCREEN: Financial Summary Hero & Cards
+       ========================================================================== */
+    .net-hero-card {
+      background: linear-gradient(145deg, var(--bg-card), var(--bg-card-elevated));
+      border: 1px solid var(--border-card);
       border-radius: var(--radius);
       padding: 18px 20px;
+      margin-bottom: 14px;
       box-shadow: var(--shadow-sm);
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .stat-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 4px;
-      height: 100%;
-    }
-
-    .stat-card.stat-green::before { background-color: var(--green-main); }
-    .stat-card.stat-red::before { background-color: var(--red-main); }
-    .stat-card.stat-blue::before { background-color: var(--primary); }
-    .stat-card.stat-purple::before { background-color: #8b5cf6; }
-
-    .stat-title {
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .stat-subtitle {
-      font-size: 0.76rem;
-      color: var(--text-light);
-    }
-
-    .stat-value {
-      font-size: 1.85rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-top: 4px;
-    }
-
-    .val-green { color: var(--green-main); }
-    .val-red { color: var(--red-main); }
-    .val-neutral { color: var(--text-main); }
-
-    /* Controls Bar */
-    .controls-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 20px;
       flex-wrap: wrap;
     }
 
-    .search-box {
+    .net-hero-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .net-hero-amount {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 2px;
+    }
+
+    .net-hero-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .summary-pair-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .summary-mini-card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 16px;
+      border: 1px solid var(--border-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-mini-card.card-emerald {
+      border-color: var(--emerald-border);
+      background: linear-gradient(160deg, var(--bg-card) 55%, var(--emerald-bg) 100%);
+    }
+
+    .summary-mini-card.card-crimson {
+      border-color: var(--crimson-border);
+      background: linear-gradient(160deg, var(--bg-card) 55%, var(--crimson-bg) 100%);
+    }
+
+    .mini-card-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mini-card-val {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-top: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .mini-card-desc {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+
+    .text-emerald { color: var(--emerald-text); }
+    .text-crimson { color: var(--crimson-text); }
+
+    /* Search & Filter Bar */
+    .search-filter-area {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-wrap {
       position: relative;
       flex: 1;
-      min-width: 260px;
-      max-width: 450px;
     }
 
-    .search-input {
-      width: 100%;
-      padding: 10px 14px 10px 38px;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-card);
-      color: var(--text-main);
-      transition: border-color 0.15s ease;
-    }
-    .search-input:focus {
-      border-color: var(--border-focus);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
-    }
-
-    .search-icon {
+    .search-wrap svg {
       position: absolute;
-      left: 12px;
+      left: 14px;
       top: 50%;
       transform: translateY(-50%);
-      color: var(--text-light);
+      color: var(--text-dim);
       pointer-events: none;
+    }
+
+    .search-field {
+      width: 100%;
+      padding: 11px 14px 11px 40px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-md);
+      color: var(--text-main);
+      font-size: 0.95rem;
+    }
+    .search-field:focus {
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px var(--emerald-bg);
     }
 
     .filter-chips {
       display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
     }
 
     .chip {
-      padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 0.83rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
       font-weight: 600;
       background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border-card);
       color: var(--text-muted);
-      cursor: pointer;
+      white-space: nowrap;
     }
     .chip.active {
-      background-color: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
+      background-color: var(--emerald);
+      border-color: var(--emerald);
+      color: #FFFFFF;
     }
 
-    /* Customer Cards Grid */
-    .customer-grid {
+    /* Customer List (Stitch Card Style) */
+    .party-list {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 16px;
-      margin-bottom: 40px;
-    }
-
-    .customer-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-sm);
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      position: relative;
-    }
-    .customer-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--primary);
-    }
-
-    .cust-card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 12px;
     }
 
-    .cust-info {
+    .party-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+    }
+    .party-card:hover {
+      background-color: var(--bg-card-elevated);
+      border-color: var(--emerald-border);
+      transform: translateY(-2px);
+    }
+
+    .party-left {
       display: flex;
       align-items: center;
       gap: 12px;
       min-width: 0;
     }
 
-    .cust-avatar {
+    .party-avatar {
       width: 44px;
       height: 44px;
-      border-radius: 50%;
-      background: var(--primary-bg);
-      color: var(--primary);
+      border-radius: 12px;
+      background-color: var(--bg-hover);
+      border: 1px solid var(--border-card);
+      color: var(--emerald-text);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.2rem;
-      font-weight: 700;
+      font-size: 1.15rem;
+      font-weight: 800;
       flex-shrink: 0;
     }
 
-    .cust-details {
+    .party-info {
       min-width: 0;
     }
 
-    .cust-name {
-      font-size: 1.12rem;
+    .party-name {
+      font-size: 1rem;
       font-weight: 700;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
       color: var(--text-main);
-    }
-
-    .cust-phone {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .cust-note {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 4px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      font-style: italic;
     }
 
-    .cust-card-bottom {
-      border-top: 1px solid var(--border-color);
-      padding-top: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    .party-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
     }
 
-    .cust-tx-count {
-      font-size: 0.8rem;
-      color: var(--text-light);
-    }
-
-    /* Balance Badge */
-    .balance-badge {
-      padding: 6px 12px;
-      border-radius: var(--radius-sm);
+    .party-right {
       text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
+      flex-shrink: 0;
     }
 
-    .badge-label {
-      font-size: 0.72rem;
+    .party-balance {
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+
+    .party-status-text {
+      font-size: 0.7rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* Floating Add Customer Button */
+    .fab-add-customer {
+      position: fixed;
+      bottom: 78px;
+      right: 20px;
+      z-index: 45;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #10B981, #059669);
+      color: #FFFFFF;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .badge-amount {
-      font-size: 1.25rem;
-      font-weight: 800;
-      line-height: 1.2;
-    }
-
-    .badge-green {
-      background-color: var(--green-bg);
-      border: 1px solid var(--green-border);
-      color: var(--green-text);
-    }
-    .badge-green .badge-amount { color: var(--green-main); }
-
-    .badge-red {
-      background-color: var(--red-bg);
-      border: 1px solid var(--red-border);
-      color: var(--red-text);
-    }
-    .badge-red .badge-amount { color: var(--red-main); }
-
-    .badge-neutral {
-      background-color: var(--bg-page);
-      border: 1px solid var(--border-color);
-      color: var(--text-muted);
-    }
-    .badge-neutral .badge-amount { color: var(--text-main); }
-
-    /* Views */
-    .view-container {
-      display: none;
-    }
-    .view-container.active {
-      display: block;
-    }
-
-    .account-header-nav {
-      display: flex;
+      font-size: 0.94rem;
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4);
+    }
+    .fab-add-customer:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(16, 185, 129, 0.5);
     }
 
-    .customer-profile-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .profile-top-row {
+    /* ==========================================================================
+       CUSTOMER DETAILED LEDGER VIEW
+       ========================================================================== */
+    .ledger-top-nav {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-
-    .profile-title-group h1 {
-      font-size: 1.8rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text-main);
-      display: flex;
       align-items: center;
+      margin-bottom: 14px;
       gap: 10px;
     }
 
-    .profile-meta {
-      display: flex;
-      gap: 14px;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-top: 6px;
-      flex-wrap: wrap;
-    }
-
-    .profile-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    /* Net Balance Banner */
-    .net-balance-banner {
-      padding: 20px 24px;
+    .audited-hero-card {
+      background-color: var(--bg-card);
       border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 14px;
+      border: 1.5px solid var(--border-card);
+    }
+    .audited-hero-card.border-emerald {
+      border-color: var(--emerald-border);
+      background: linear-gradient(145deg, var(--bg-card) 40%, var(--emerald-bg) 100%);
+    }
+    .audited-hero-card.border-crimson {
+      border-color: var(--crimson-border);
+      background: linear-gradient(145deg, var(--bg-card) 40%, var(--crimson-bg) 100%);
+    }
+
+    .audited-top {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
     }
 
-    .net-banner-green {
-      background: linear-gradient(135deg, var(--green-bg), rgba(22, 163, 74, 0.12));
-      border: 2px solid var(--green-border);
-    }
-    .net-banner-red {
-      background: linear-gradient(135deg, var(--red-bg), rgba(220, 38, 38, 0.12));
-      border: 2px solid var(--red-border);
-    }
-    .net-banner-neutral {
-      background-color: var(--bg-page);
-      border: 2px solid var(--border-color);
+    .audited-title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-main);
     }
 
-    .net-banner-text {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+    .audited-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 3px;
     }
 
-    .net-banner-label {
-      font-size: 1.05rem;
-      font-weight: 700;
-    }
-    .net-banner-green .net-banner-label { color: var(--green-text); }
-    .net-banner-red .net-banner-label { color: var(--red-text); }
-    .net-banner-neutral .net-banner-label { color: var(--text-muted); }
-
-    .net-banner-amount {
-      font-size: 2.5rem;
+    .audited-balance-val {
+      font-size: 2.25rem;
       font-weight: 900;
       line-height: 1.1;
-      letter-spacing: -0.03em;
-    }
-    .net-banner-green .net-banner-amount { color: var(--green-main); }
-    .net-banner-red .net-banner-amount { color: var(--red-main); }
-    .net-banner-neutral .net-banner-amount { color: var(--text-main); }
-
-    .net-banner-desc {
-      font-size: 0.88rem;
-      color: var(--text-muted);
+      letter-spacing: -0.02em;
     }
 
-    /* Summary Breakdown */
-    .ledger-summary-cols {
+    .audited-status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .breakdown-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
     }
 
-    .ledger-sub-card {
-      background-color: var(--bg-page);
-      border: 1px solid var(--border-color);
+    .breakdown-item {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-subtle);
       border-radius: var(--radius-sm);
-      padding: 12px 16px;
+      padding: 10px 12px;
     }
 
-    .sub-card-title {
-      font-size: 0.78rem;
+    .breakdown-label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
       font-weight: 600;
       text-transform: uppercase;
-      color: var(--text-muted);
     }
 
-    .sub-card-value {
-      font-size: 1.35rem;
+    .breakdown-val {
+      font-size: 1.08rem;
       font-weight: 800;
       margin-top: 2px;
     }
 
-    /* Add Transaction Card */
-    .add-tx-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 20px 24px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .add-tx-card h3 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .tx-form-grid {
+    /* Quick Action Icon Buttons (Stitch 4-col grid) */
+    .quick-action-grid {
       display: grid;
-      grid-template-columns: auto 1fr 1fr 2fr auto;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .qa-btn {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-md);
+      padding: 12px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .qa-btn:hover {
+      background-color: var(--bg-card-elevated);
+      border-color: var(--emerald-border);
+      color: var(--text-main);
+    }
+    .qa-btn.qa-danger:hover {
+      border-color: var(--crimson-border);
+      color: var(--crimson-text);
+    }
+
+    /* Filter Toolbar */
+    .ledger-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .toolbar-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .mini-input {
+      padding: 7px 10px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-size: 0.84rem;
+    }
+
+    /* Ledger Table Card */
+    .ledger-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.ledger-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    table.ledger-table th {
+      background-color: var(--bg-input);
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    table.ledger-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: middle;
+    }
+
+    table.ledger-table tbody tr:hover {
+      background-color: var(--bg-hover);
+    }
+
+    .run-pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .run-emerald { background: var(--emerald-bg); color: var(--emerald-text); border: 1px solid var(--emerald-border); }
+    .run-crimson { background: var(--crimson-bg); color: var(--crimson-text); border: 1px solid var(--crimson-border); }
+    .run-neutral { background: var(--bg-input); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+
+    .row-actions {
+      display: flex;
+      gap: 4px;
+      justify-content: flex-end;
+    }
+
+    .row-icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .row-icon-btn:hover { background: var(--bg-input); color: var(--text-main); }
+    .row-icon-btn.del:hover { background: var(--crimson-bg); color: var(--crimson-text); }
+
+    /* Sticky Dual Bottom Action Bar (Customer Ledger Only) */
+    .sticky-dual-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      padding: 12px 16px;
+      z-index: 50;
+      display: none;
+      backdrop-filter: blur(12px);
+    }
+    .sticky-dual-bar.visible { display: block; }
+
+    .dual-bar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 12px;
-      align-items: end;
     }
 
-    @media (max-width: 900px) {
-      .tx-form-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .tx-form-grid .full-span-mobile {
-        grid-column: 1 / -1;
-      }
+    /* ==========================================================================
+       BOTTOM NAVIGATION BAR (Home & DBMS)
+       ========================================================================== */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      z-index: 40;
+      display: flex;
+      justify-content: center;
+      padding: 8px 16px;
+      backdrop-filter: blur(12px);
+    }
+    .bottom-nav.hidden { display: none; }
+
+    .bottom-nav-inner {
+      max-width: 500px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
     }
 
-    @media (max-width: 550px) {
-      .tx-form-grid {
-        grid-template-columns: 1fr;
-      }
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+    .nav-tab.active {
+      color: var(--emerald-text);
+      background-color: var(--emerald-bg);
+    }
+
+    /* ==========================================================================
+       DBMS & BACKUP SCREEN (Stitch Screen 6)
+       ========================================================================== */
+    .dbms-section-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .dbms-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .dbms-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .dbms-stat-box {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      text-align: center;
+    }
+
+    .formula-box {
+      background-color: var(--bg-input);
+      border: 1px solid var(--emerald-border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      color: var(--emerald-text);
+      margin-top: 10px;
+    }
+
+    .utilities-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    /* ==========================================================================
+       MODALS (Add Transaction, Add Customer, Confirm Delete)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(4px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 480px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      animation: modalUp 0.18s ease-out;
+    }
+
+    @keyframes modalUp {
+      from { transform: translateY(14px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .modal-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-title { font-size: 1.12rem; font-weight: 700; }
+
+    .modal-body {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-height: 75vh;
+      overflow-y: auto;
+    }
+
+    .modal-foot {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border-subtle);
+      background-color: var(--bg-input);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
     }
 
     .form-group {
@@ -752,685 +978,455 @@
     }
 
     .form-label {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
     }
 
-    .form-control {
+    .form-input {
       width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-sm);
+      padding: 11px 14px;
       background-color: var(--bg-input);
-      color: var(--text-main);
-      font-size: 0.95rem;
-    }
-    .form-control:focus {
-      border-color: var(--border-focus);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
-    }
-
-    .tx-type-toggle {
-      display: flex;
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border-card);
       border-radius: var(--radius-sm);
-      padding: 3px;
-      background-color: var(--bg-page);
-      gap: 4px;
+      color: var(--text-main);
+      font-size: 0.96rem;
+    }
+    .form-input:focus {
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px var(--emerald-bg);
     }
 
-    .tx-type-btn {
-      flex: 1;
-      padding: 8px 14px;
-      border-radius: 6px;
+    /* Large Hero Amount Input (Stitch Add Transaction style) */
+    .hero-amount-box {
+      background-color: var(--bg-input);
+      border: 1.5px solid var(--border-card);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-amount-box:focus-within {
+      border-color: var(--emerald);
+    }
+    .hero-rupee {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+    .hero-amount-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: var(--text-main);
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    /* Credit / Debit Toggle Switch */
+    .type-toggle-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background-color: var(--bg-input);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .type-toggle-btn {
+      padding: 10px 8px;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--text-muted);
       font-weight: 700;
       font-size: 0.88rem;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 2px;
-      background: transparent;
-      color: var(--text-muted);
+    }
+    .type-toggle-btn small { font-size: 0.7rem; font-weight: 500; opacity: 0.88; }
+    .type-toggle-btn.active-credit {
+      background-color: var(--emerald);
+      color: #FFFFFF;
+    }
+    .type-toggle-btn.active-debit {
+      background-color: var(--crimson);
+      color: #FFFFFF;
     }
 
-    .tx-type-btn small {
-      font-size: 0.72rem;
-      font-weight: 500;
-      opacity: 0.85;
-    }
-
-    .tx-type-btn.active-credit {
-      background-color: var(--green-main);
-      color: #ffffff;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .tx-type-btn.active-debit {
-      background-color: var(--red-main);
-      color: #ffffff;
-      box-shadow: var(--shadow-sm);
-    }
-
-    /* Table Toolbar */
-    .table-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
-
-    .table-filter-group {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    /* Table Card */
-    .table-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow-sm);
-      overflow: hidden;
-      margin-bottom: 40px;
-    }
-
-    .table-responsive {
-      width: 100%;
-      overflow-x: auto;
-    }
-
-    table.ledger-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.93rem;
-    }
-
-    table.ledger-table th {
-      background-color: var(--bg-page);
-      color: var(--text-muted);
-      font-weight: 700;
+    .info-alert-card {
+      background-color: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
       font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border-color);
-      white-space: nowrap;
-    }
-
-    table.ledger-table td {
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--border-color);
-      vertical-align: middle;
-    }
-
-    table.ledger-table tbody tr:hover {
-      background-color: var(--bg-card-hover);
-    }
-
-    .td-num {
-      width: 50px;
-      color: var(--text-light);
-      font-weight: 600;
-    }
-
-    .td-date {
-      white-space: nowrap;
-      font-weight: 500;
-    }
-
-    .td-desc {
-      max-width: 320px;
-      font-weight: 500;
-    }
-
-    .amount-cell {
-      font-weight: 700;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .amount-credit { color: var(--green-main); }
-    .amount-debit { color: var(--red-main); }
-
-    .balance-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-size: 0.86rem;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .pill-green {
-      background-color: var(--green-bg);
-      color: var(--green-text);
-      border: 1px solid var(--green-border);
-    }
-
-    .pill-red {
-      background-color: var(--red-bg);
-      color: var(--red-text);
-      border: 1px solid var(--red-border);
-    }
-
-    .pill-neutral {
-      background-color: var(--bg-page);
-      color: var(--text-muted);
-      border: 1px solid var(--border-color);
-    }
-
-    .row-actions {
-      display: flex;
-      gap: 6px;
-      justify-content: flex-end;
-    }
-
-    .row-btn {
-      width: 32px;
-      height: 32px;
-      border-radius: 6px;
-      background: transparent;
-      border: 1px solid transparent;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .row-btn:hover {
-      background-color: var(--bg-page);
-      border-color: var(--border-color);
-      color: var(--text-main);
-    }
-    .row-btn.btn-delete:hover {
-      color: var(--red-main);
-      background-color: var(--red-bg);
-    }
-
-    tr.opening-balance-row {
-      background-color: var(--bg-page);
-      font-weight: 600;
-      border-bottom: 2px solid var(--border-color);
-    }
-
-    /* Modals */
-    .modal-backdrop {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background-color: rgba(0, 0, 0, 0.55);
-      backdrop-filter: blur(3px);
-      z-index: 100;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .modal-backdrop.open { display: flex; }
-
-    .modal-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      width: 100%;
-      max-width: 520px;
-      box-shadow: var(--shadow-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      animation: modalFadeIn 0.18s ease-out;
-    }
-
-    @keyframes modalFadeIn {
-      from { transform: scale(0.96); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
-
-    .modal-header {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border-color);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .modal-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    .modal-body {
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      max-height: 75vh;
-      overflow-y: auto;
-    }
-
-    .modal-footer {
-      padding: 14px 20px;
-      border-top: 1px solid var(--border-color);
-      background-color: var(--bg-page);
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
+      color: var(--text-secondary);
     }
 
     /* Toast */
     .toast-container {
       position: fixed;
-      bottom: 24px;
-      right: 24px;
+      bottom: 84px;
+      right: 20px;
       z-index: 200;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
       pointer-events: none;
     }
-
     .toast {
-      background-color: #1e293b;
-      color: #ffffff;
-      padding: 12px 18px;
+      background-color: #1E293B;
+      color: #F8FAFC;
+      padding: 12px 16px;
       border-radius: var(--radius-sm);
+      border-left: 4px solid var(--emerald);
       box-shadow: var(--shadow-lg);
-      font-size: 0.92rem;
-      font-weight: 500;
+      font-size: 0.88rem;
+      font-weight: 600;
       display: flex;
       align-items: center;
-      gap: 10px;
-      pointer-events: auto;
-      animation: toastIn 0.2s ease-out;
-      border-left: 4px solid var(--primary);
+      gap: 8px;
+      animation: fadeIn 0.2s ease;
     }
-    .toast.toast-success { border-left-color: var(--green-main); }
-    .toast.toast-error { border-left-color: var(--red-main); }
+    .toast.err { border-left-color: var(--crimson); }
 
-    @keyframes toastIn {
-      from { transform: translateY(20px); opacity: 0; }
-      to { transform: translateY(0); opacity: 1; }
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .breakdown-grid { grid-template-columns: 1fr; }
+      .dbms-stats-grid { grid-template-columns: 1fr; }
+      .fab-add-customer { bottom: 76px; right: 16px; }
     }
 
-    /* Print View */
+    /* Print / PDF Styles */
     @media print {
-      body { background-color: #fff !important; color: #000 !important; }
-      .app-header, .sample-banner, .account-header-nav, .add-tx-card,
-      .table-toolbar, .row-actions, .header-actions, .modal-backdrop,
-      .toast-container, .profile-actions, .btn { display: none !important; }
-      .customer-profile-card, .table-card { border: none !important; box-shadow: none !important; padding: 0 !important; }
-      .net-balance-banner { border: 2px solid #000 !important; background: #f8fafc !important; color: #000 !important; }
-      .net-banner-green .net-banner-amount, .net-banner-red .net-banner-amount { color: #000 !important; }
-      table.ledger-table th, table.ledger-table td { border-bottom: 1px solid #ccc !important; padding: 8px 10px !important; }
-      .print-only-header { display: block !important; margin-bottom: 20px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+      body { background: #fff !important; color: #000 !important; padding: 0 !important; }
+      .top-header, .sample-banner, .ledger-top-nav, .quick-action-grid,
+      .ledger-toolbar, .row-actions, .sticky-dual-bar, .bottom-nav,
+      .fab-add-customer, .modal-backdrop, .toast-container { display: none !important; }
+      .audited-hero-card, .ledger-card { border: 1px solid #ccc !important; background: #fff !important; color: #000 !important; }
+      .text-emerald, .text-crimson { color: #000 !important; }
+      .print-only-header { display: block !important; margin-bottom: 16px; border-bottom: 2px solid #000; padding-bottom: 8px; }
     }
-
     .print-only-header { display: none; }
   </style>
 </head>
 <body>
 
   <!-- ========================================================================
-       Top Navigation Bar
+       TOP HEADER
        ======================================================================== -->
-  <header class="app-header">
-    <div class="header-content">
-      <a href="#" class="brand" id="brand-logo" title="Home (Sabhi Hisab)">
-        <div class="brand-icon">₹</div>
-        <div>
-          <div class="brand-title">Hisab Kitab <span style="font-size:0.95rem; font-weight:600; color:var(--text-muted);">(हिसाब किताब)</span></div>
-          <div class="brand-subtitle">
-            Offline Daily Ledger
-            <span class="dbms-badge">DBMS v2</span>
+  <header class="top-header">
+    <div class="header-inner">
+      <a href="#" class="brand" id="brand-logo">
+        <div class="brand-logo">₹</div>
+        <div class="brand-text">
+          <h1>Hisab Kitab</h1>
+          <div class="subtitle">
+            <span>हिसाब किताब</span>
+            <span class="status-pill"><span class="status-dot"></span>100% ऑफ़लाइन</span>
           </div>
         </div>
       </a>
 
       <div class="header-actions">
-        <!-- DBMS File Menu -->
-        <button class="btn btn-secondary btn-sm" id="btn-open-dbms-modal" title="Manage DBMS Database File">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
-          DBMS Database
-        </button>
-
-        <!-- Export Backup -->
-        <button class="btn btn-secondary btn-sm" id="btn-export-backup" title="Save DBMS Database File">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-          Export DBMS
-        </button>
-
-        <!-- Import Backup -->
-        <button class="btn btn-secondary btn-sm" id="btn-import-backup" title="Open DBMS Database File">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
-          Import DBMS
-        </button>
-        <input type="file" id="import-file-input" accept=".json" style="display:none;">
-
-        <!-- Dark/Light Mode Toggle -->
-        <button class="btn-icon" id="theme-toggle" title="Toggle Light / Dark Mode">
-          <svg id="theme-icon-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
-          <svg id="theme-icon-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none;"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
+        <button class="icon-btn" id="theme-toggle" title="Light / Dark Mode">
+          <svg id="theme-icon-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none;"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+          <svg id="theme-icon-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Sample Data Notice Banner -->
+  <!-- Sample Data Notice -->
   <div class="sample-banner" id="sample-banner" style="display:none;">
-    <div>
-      <strong>✨ Sample Data Active:</strong> You are exploring sample customer accounts (e.g. brother's ₹50k opening credit).
-    </div>
-    <div style="display:flex; gap:8px;">
-      <button class="btn btn-sm btn-secondary" id="btn-clear-sample" style="background:#fff; color:#92400e;">
-        Clear Sample Data
+    <span>✨ <strong>Sample Data Active:</strong> डेमो खाते लोड हैं।</span>
+    <button class="btn btn-sm btn-outline" id="btn-clear-sample">Clear Sample Data</button>
+  </div>
+
+  <!-- ========================================================================
+       MAIN CONTENT SHELL
+       ======================================================================== -->
+  <div class="app-shell">
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 1: HOME / ACCOUNTS & LEDGER LIST
+         ---------------------------------------------------------------------- -->
+    <section class="view-section active" id="view-dashboard">
+      <!-- Net Balance Hero -->
+      <div class="net-hero-card">
+        <div>
+          <div class="net-hero-label">कुल नेट बैलेंस (Overall Net Position)</div>
+          <div class="net-hero-amount tabular-nums" id="stat-net-difference">₹0</div>
+          <div class="net-hero-sub" id="stat-net-sub">कुल खाते: <strong id="stat-total-customers">0</strong></div>
+        </div>
+        <div class="status-pill" style="font-size:0.78rem; padding:5px 12px;">
+          <span class="status-dot"></span> DBMS Synced
+        </div>
+      </div>
+
+      <!-- Two-Column Credit / Debit Summary -->
+      <div class="summary-pair-grid">
+        <div class="summary-mini-card card-emerald">
+          <div class="mini-card-title">🟢 मुझे देने हैं (Credit)</div>
+          <div class="mini-card-val text-emerald tabular-nums" id="stat-total-i-owe">₹0</div>
+          <div class="mini-card-desc">लोगों को वापस करने हैं</div>
+        </div>
+
+        <div class="summary-mini-card card-crimson">
+          <div class="mini-card-title">🔴 मुझे लेने हैं (Debit)</div>
+          <div class="mini-card-val text-crimson tabular-nums" id="stat-total-they-owe">₹0</div>
+          <div class="mini-card-desc">लोगों से लेने बाकी हैं</div>
+        </div>
+      </div>
+
+      <!-- Search & Filter Chips -->
+      <div class="search-filter-area">
+        <div class="search-row">
+          <div class="search-wrap">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+            <input type="text" class="search-field" id="search-customer-input" placeholder="ग्राहक का नाम या मोबाइल नंबर खोजें...">
+          </div>
+        </div>
+
+        <div class="filter-chips">
+          <button class="chip active" data-filter="all">सभी (All)</button>
+          <button class="chip" data-filter="i-owe">देने हैं (Green)</button>
+          <button class="chip" data-filter="they-owe">लेने हैं (Red)</button>
+          <button class="chip" data-filter="settled">बराबर (₹0)</button>
+        </div>
+      </div>
+
+      <!-- Party List Cards -->
+      <div class="party-list" id="customer-grid-container"></div>
+
+      <!-- Empty State -->
+      <div id="customer-empty-state" style="display:none; text-align:center; padding:48px 16px;">
+        <div style="font-size:2.8rem; margin-bottom:10px;">📒</div>
+        <h3 style="font-size:1.15rem; margin-bottom:6px;">कोई ग्राहक नहीं मिला</h3>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:18px;">नया खाता शुरू करने के लिए नीचे दिए गए बटन पर क्लिक करें।</p>
+        <button class="btn btn-emerald" id="btn-empty-add-customer">+ नया ग्राहक जोड़ें</button>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 2: CUSTOMER DETAILED LEDGER
+         ---------------------------------------------------------------------- -->
+    <section class="view-section" id="view-customer">
+      <div class="ledger-top-nav">
+        <button class="btn btn-outline btn-sm" id="btn-back-to-dashboard">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7 7l-7-7 7-7"></path></svg>
+          वापस (सभी खाते)
+        </button>
+        <div style="font-size:0.82rem; color:var(--text-muted);">
+          कुल एंट्री: <strong id="acct-tx-count" style="color:var(--text-main);">0</strong>
+        </div>
+      </div>
+
+      <!-- Print Only Header -->
+      <div class="print-only-header">
+        <h2>HISAB KITAB (STATEMENT OF ACCOUNT)</h2>
+        <div id="print-date" style="font-size:0.9rem;"></div>
+      </div>
+
+      <!-- Audited Net Balance Hero Card -->
+      <div class="audited-hero-card border-emerald" id="acct-net-banner">
+        <div class="audited-top">
+          <div>
+            <div class="audited-title" id="acct-cust-name">Customer Name</div>
+            <div class="audited-meta" id="acct-cust-phone">📱 -</div>
+            <div class="audited-meta" id="acct-cust-note">📝 -</div>
+          </div>
+          <div style="text-align:right;">
+            <div class="audited-balance-val tabular-nums" id="acct-net-amount">₹0</div>
+            <div class="audited-status-badge" id="acct-net-label">हिसाब बराबर</div>
+          </div>
+        </div>
+        <div style="font-size:0.82rem; color:var(--text-muted);" id="acct-net-explanation">-</div>
+
+        <!-- 3 Breakdown Items -->
+        <div class="breakdown-grid">
+          <div class="breakdown-item">
+            <div class="breakdown-label">Opening (पहले का)</div>
+            <div class="breakdown-val tabular-nums" id="acct-sum-opening">₹0</div>
+            <div style="font-size:0.7rem; color:var(--text-dim);" id="acct-sum-opening-type">-</div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label text-emerald">कुल Credit (मुझे मिले)</div>
+            <div class="breakdown-val text-emerald tabular-nums" id="acct-sum-credit">₹0</div>
+          </div>
+          <div class="breakdown-item">
+            <div class="breakdown-label text-crimson">कुल Debit (उन्होंने लिए)</div>
+            <div class="breakdown-val text-crimson tabular-nums" id="acct-sum-debit">₹0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Quick Action Icon Buttons (Core Only) -->
+      <div class="quick-action-grid">
+        <button class="qa-btn" id="btn-print-account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2m-10 0v4h8v-4"></path></svg>
+          <span>PDF खाता</span>
+        </button>
+        <button class="qa-btn" id="btn-export-csv">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Excel CSV</span>
+        </button>
+        <button class="qa-btn" id="btn-edit-customer-profile">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+          <span>Edit खाता</span>
+        </button>
+        <button class="qa-btn qa-danger" id="btn-delete-customer">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+          <span>Delete</span>
+        </button>
+      </div>
+
+      <!-- Filter Toolbar -->
+      <div class="ledger-toolbar">
+        <div class="toolbar-filters">
+          <input type="text" class="mini-input" id="tx-table-search" placeholder="विवरण खोजें..." style="width:150px;">
+          <select class="mini-input" id="tx-filter-type">
+            <option value="all">सभी (All)</option>
+            <option value="credit">सिर्फ Credit</option>
+            <option value="debit">सिर्फ Debit</option>
+          </select>
+          <input type="date" class="mini-input" id="tx-filter-from" title="From Date">
+          <input type="date" class="mini-input" id="tx-filter-to" title="To Date">
+          <button class="btn btn-outline btn-sm" id="btn-reset-tx-filters">Reset</button>
+        </div>
+
+        <button class="btn btn-outline btn-sm" id="btn-toggle-sort">
+          <span id="sort-icon">⬇️</span>
+          <span id="sort-label">नया पहले</span>
+        </button>
+      </div>
+
+      <!-- Transactions Table -->
+      <div class="ledger-card">
+        <div class="table-scroll">
+          <table class="ledger-table" id="tx-ledger-table">
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>तारीख (Date)</th>
+                <th>विवरण (Description)</th>
+                <th style="text-align:right; color:var(--crimson-text);">Debit (लिए)</th>
+                <th style="text-align:right; color:var(--emerald-text);">Credit (मिले)</th>
+                <th style="text-align:right;">बैलेंस</th>
+                <th style="text-align:right;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tx-table-body"></tbody>
+          </table>
+        </div>
+
+        <div id="tx-empty-state" style="display:none; text-align:center; padding:36px 16px;">
+          <div style="font-size:2.2rem; margin-bottom:6px;">📝</div>
+          <div style="font-weight:700;">कोई लेन-देन नहीं मिला</div>
+          <div style="font-size:0.84rem; color:var(--text-muted); margin-top:4px;">नीचे दिए गए लाल या हरे बटन से नई एंट्री जोड़ें।</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SCREEN 3: BACKUP & DBMS MANAGEMENT
+         ---------------------------------------------------------------------- -->
+    <section class="view-section" id="view-dbms">
+      <div class="dbms-section-card">
+        <div class="dbms-header-row">
+          <div>
+            <h2 style="font-size:1.25rem; font-weight:800;">🗄️ DBMS डेटाबेस और बैकअप</h2>
+            <p style="font-size:0.82rem; color:var(--text-muted); margin-top:2px;">100% ऑफ़लाइन डेटाबेस — Zero-Cloud Leakage Guaranteed</p>
+          </div>
+          <span class="status-pill"><span class="status-dot"></span>Active</span>
+        </div>
+
+        <div class="dbms-stats-grid">
+          <div class="dbms-stat-box">
+            <div style="font-size:0.74rem; color:var(--text-muted);">कुल खाते (Parties)</div>
+            <div style="font-size:1.4rem; font-weight:800; margin-top:4px;" id="dbms-stat-parties">0</div>
+          </div>
+          <div class="dbms-stat-box">
+            <div style="font-size:0.74rem; color:var(--text-muted);">कुल एंट्री (Entries)</div>
+            <div style="font-size:1.4rem; font-weight:800; margin-top:4px;" id="dbms-stat-entries">0</div>
+          </div>
+          <div class="dbms-stat-box">
+            <div style="font-size:0.74rem; color:var(--text-muted);">डेटाबेस फ़ाइल</div>
+            <div style="font-size:0.82rem; font-weight:700; margin-top:8px; color:var(--emerald-text);" class="mono">hisab_kitab_dbms.json</div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px; margin-top:16px;">
+          <button class="btn btn-emerald btn-block" id="btn-export-backup">
+            💾 1-Click Export DBMS (बैकअप डाउनलोड करें)
+          </button>
+          <button class="btn btn-outline btn-block" id="btn-import-backup">
+            📂 Restore / Import DBMS (बैकअप फ़ाइल लोड करें)
+          </button>
+          <input type="file" id="import-file-input" accept=".json" style="display:none;">
+        </div>
+      </div>
+
+      <!-- Accounting Formula Card -->
+      <div class="dbms-section-card">
+        <h3 style="font-size:1rem; font-weight:700;">📐 अकाउंटिंग नियम व लेज़र निर्देश</h3>
+        <div class="formula-box mono">
+          Net Balance = (Opening) + Total Credit - Total Debit
+        </div>
+        <div style="font-size:0.84rem; color:var(--text-muted); margin-top:10px; display:flex; flex-direction:column; gap:4px;">
+          <div>🟢 <strong>Credit (+):</strong> मुझे मिले (उन्होंने दिए) — बैलेंस बढ़ता है (मुझे देने हैं)।</div>
+          <div>🔴 <strong>Debit (-):</strong> उन्होंने लिए (मैंने दिए) — बैलेंस घटता है (मुझे लेने हैं)।</div>
+        </div>
+      </div>
+
+      <!-- Audit Logs Card -->
+      <div class="dbms-section-card">
+        <div class="dbms-header-row">
+          <h3 style="font-size:1rem; font-weight:700;">📜 सुरक्षा लॉग / ऑडिट हिस्ट्री</h3>
+          <button class="btn btn-outline btn-sm" id="btn-refresh-audit">रिफ्रेश</button>
+        </div>
+        <div id="audit-log-container" class="mono" style="max-height:220px; overflow-y:auto; background:var(--bg-input); padding:12px; border-radius:10px; font-size:0.76rem; border:1px solid var(--border-subtle); color:var(--text-secondary);"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Floating + Add Customer Button (Home View) -->
+  <button class="fab-add-customer" id="btn-open-add-customer">
+    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
+    नया ग्राहक जोड़ें
+  </button>
+
+  <!-- Sticky Dual Bottom Bar (Customer Ledger View) -->
+  <div class="sticky-dual-bar" id="sticky-dual-bar">
+    <div class="dual-bar-inner">
+      <button class="btn btn-crimson btn-block" id="btn-open-tx-debit">
+        - उन्होंने लिए (Debit)
+      </button>
+      <button class="btn btn-emerald btn-block" id="btn-open-tx-credit">
+        + मुझे मिले (Credit)
       </button>
     </div>
   </div>
 
-  <!-- ========================================================================
-       MAIN VIEW 1: Dashboard & Customer Directory
-       ======================================================================== -->
-  <main class="container view-container active" id="view-dashboard">
-
-    <!-- Overall Dashboard Statistics -->
-    <section class="stats-grid">
-      <!-- Total I Owe -->
-      <div class="stat-card stat-green">
-        <div class="stat-title">
-          <span>Kul Dene Hain (I Owe)</span>
-          <span style="font-size:1.1rem;">🟢</span>
-        </div>
-        <div class="stat-subtitle">Mujhe sabhi ko wapas dene hain</div>
-        <div class="stat-value val-green" id="stat-total-i-owe">₹0</div>
-      </div>
-
-      <!-- Total Owed to Me -->
-      <div class="stat-card stat-red">
-        <div class="stat-title">
-          <span>Kul Lene Hain (Owed to Me)</span>
-          <span style="font-size:1.1rem;">🔴</span>
-        </div>
-        <div class="stat-subtitle">Mujhe logo se lene bache hain</div>
-        <div class="stat-value val-red" id="stat-total-they-owe">₹0</div>
-      </div>
-
-      <!-- Total Customers -->
-      <div class="stat-card stat-blue">
-        <div class="stat-title">
-          <span>Kul Customer Accounts</span>
-          <span style="font-size:1.1rem;">👥</span>
-        </div>
-        <div class="stat-subtitle">Active DBMS Khata accounts</div>
-        <div class="stat-value val-neutral" id="stat-total-customers">0</div>
-      </div>
-
-      <!-- Net Ledger Status -->
-      <div class="stat-card stat-purple">
-        <div class="stat-title">
-          <span>Net Sthiti (Net Balance)</span>
-          <span style="font-size:1.1rem;">⚖️</span>
-        </div>
-        <div class="stat-subtitle">Kul antar (Overall Position)</div>
-        <div class="stat-value" id="stat-net-difference">₹0</div>
-      </div>
-    </section>
-
-    <!-- Controls Bar -->
-    <section class="controls-bar">
-      <!-- Search Input -->
-      <div class="search-box">
-        <svg class="search-icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
-        <input type="text" class="search-input" id="search-customer-input" placeholder="Customer name ya mobile number khojein...">
-      </div>
-
-      <!-- Filter Chips -->
-      <div class="filter-chips">
-        <button class="chip active" data-filter="all">Sabhi (All)</button>
-        <button class="chip" data-filter="i-owe">Dene Hain (Green)</button>
-        <button class="chip" data-filter="they-owe">Lene Hain (Red)</button>
-        <button class="chip" data-filter="settled">Barabar (₹0)</button>
-      </div>
-
-      <!-- Add Customer Button -->
-      <button class="btn btn-primary btn-lg" id="btn-open-add-customer">
-        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v16m8-8H4"></path></svg>
-        Naya Customer Jodein
+  <!-- Bottom Navigation Bar (Home & DBMS) -->
+  <nav class="bottom-nav" id="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button class="nav-tab active" data-nav="dashboard">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg>
+        <span>खाते (Accounts)</span>
       </button>
-    </section>
-
-    <!-- Customer Cards Grid -->
-    <section class="customer-grid" id="customer-grid-container">
-      <!-- Dynamically Rendered -->
-    </section>
-
-    <!-- Empty State -->
-    <div class="empty-state" id="customer-empty-state" style="display:none; text-align:center; padding:60px 20px;">
-      <div style="font-size:3rem; margin-bottom:12px; opacity:0.7;">📒</div>
-      <h3 style="font-size:1.25rem; font-weight:700; margin-bottom:6px;">Koi Customer Nahi Mila</h3>
-      <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:20px;">Abhi koi record nahi mila ya search ke anuroop koi customer nahi hai.</p>
-      <button class="btn btn-primary" id="btn-empty-add-customer">+ Pehla Customer Jodein</button>
-    </div>
-
-  </main>
-
-  <!-- ========================================================================
-       MAIN VIEW 2: Customer Account Ledger Details
-       ======================================================================== -->
-  <main class="container view-container" id="view-customer">
-
-    <!-- Top Navigation / Breadcrumbs -->
-    <div class="account-header-nav">
-      <button class="btn btn-secondary" id="btn-back-to-dashboard">
-        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m7 7l-7-7 7-7"></path></svg>
-        Sabhi Customers (Wapas)
+      <button class="nav-tab" data-nav="dbms">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+        <span>DBMS डेटाबेस</span>
       </button>
-
-      <div class="header-actions">
-        <!-- Print / PDF -->
-        <button class="btn btn-secondary btn-sm" id="btn-print-account">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2m-10 0v4h8v-4"></path></svg>
-          Print / PDF
-        </button>
-
-        <!-- Export CSV -->
-        <button class="btn btn-secondary btn-sm" id="btn-export-csv">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-          CSV
-        </button>
-
-        <!-- Edit Customer -->
-        <button class="btn btn-secondary btn-sm" id="btn-edit-customer-profile">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-          Edit
-        </button>
-
-        <!-- Delete Customer -->
-        <button class="btn btn-secondary btn-sm" id="btn-delete-customer" style="color:var(--red-main);">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
-          Delete
-        </button>
-      </div>
     </div>
-
-    <!-- Print Only Header -->
-    <div class="print-only-header">
-      <h2 style="font-size:1.6rem; font-weight:800; margin-bottom:4px;">HISAB KITAB (STATEMENT OF ACCOUNT)</h2>
-      <div id="print-date" style="font-size:0.9rem; color:#555;"></div>
-    </div>
-
-    <!-- Customer Profile & Overall Summary Box -->
-    <section class="customer-profile-card">
-      <div class="profile-top-row">
-        <div class="profile-title-group">
-          <h1 id="acct-cust-name">Customer Name</h1>
-          <div class="profile-meta">
-            <span id="acct-cust-phone">📱 Mobile: -</span>
-            <span id="acct-cust-created">🗓️ Shuru: -</span>
-            <span id="acct-cust-note" style="font-style: italic;">📝 -</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Big Highlight Net Balance Banner -->
-      <div class="net-balance-banner net-banner-green" id="acct-net-banner">
-        <div class="net-banner-text">
-          <div class="net-banner-label" id="acct-net-label">Bacha Hua (Net Balance)</div>
-          <div class="net-banner-amount" id="acct-net-amount">₹0</div>
-          <div class="net-banner-desc" id="acct-net-explanation">Calculation description</div>
-        </div>
-        <div style="text-align:right;">
-          <div style="font-size:0.85rem; color:var(--text-muted); font-weight:600;">Kul Entries: <span id="acct-tx-count" style="font-weight:800; color:var(--text-main);">0</span></div>
-        </div>
-      </div>
-
-      <!-- 3 Sub Summary Cards -->
-      <div class="ledger-summary-cols">
-        <!-- Opening Balance -->
-        <div class="ledger-sub-card">
-          <div class="sub-card-title">Opening Balance (Pehle Ka)</div>
-          <div class="sub-card-value" id="acct-sum-opening">₹0</div>
-          <small id="acct-sum-opening-type" style="color:var(--text-muted); font-size:0.75rem;">-</small>
-        </div>
-
-        <!-- Total Credit -->
-        <div class="ledger-sub-card">
-          <div class="sub-card-title" style="color:var(--green-main);">Kul Credit (Mujhe Mile)</div>
-          <div class="sub-card-value val-green" id="acct-sum-credit">₹0</div>
-          <small style="color:var(--text-muted); font-size:0.75rem;">Customer ne diye / jama kiye</small>
-        </div>
-
-        <!-- Total Debit -->
-        <div class="ledger-sub-card">
-          <div class="sub-card-title" style="color:var(--red-main);">Kul Debit (Unhone Liye)</div>
-          <div class="sub-card-value val-red" id="acct-sum-debit">₹0</div>
-          <small style="color:var(--text-muted); font-size:0.75rem;">Customer ne mujhse liye</small>
-        </div>
-      </div>
-    </section>
-
-    <!-- Quick Add Transaction Card -->
-    <section class="add-tx-card">
-      <h3>
-        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-        Naya Hisab Jodein (New Transaction)
-      </h3>
-
-      <form id="form-quick-add-tx" onsubmit="return false;">
-        <div class="tx-form-grid">
-          <!-- Type (Credit / Debit) -->
-          <div class="form-group full-span-mobile">
-            <label class="form-label">Type (Kism)</label>
-            <div class="tx-type-toggle">
-              <button type="button" class="tx-type-btn active-credit" id="toggle-type-credit">
-                <span>Credit (+)</span>
-                <small>Mujhe Mile</small>
-              </button>
-              <button type="button" class="tx-type-btn" id="toggle-type-debit">
-                <span>Debit (-)</span>
-                <small>Unhone Liye</small>
-              </button>
-            </div>
-          </div>
-
-          <!-- Amount -->
-          <div class="form-group">
-            <label class="form-label" for="tx-input-amount">Rakam (Amount ₹) *</label>
-            <input type="number" step="any" min="0.01" class="form-control" id="tx-input-amount" placeholder="e.g. 500" required>
-          </div>
-
-          <!-- Date -->
-          <div class="form-group">
-            <label class="form-label" for="tx-input-date">Tarikh (Date) *</label>
-            <input type="date" class="form-control" id="tx-input-date" required>
-          </div>
-
-          <!-- Description -->
-          <div class="form-group full-span-mobile">
-            <label class="form-label" for="tx-input-desc">Vivaran (Description / Reason)</label>
-            <input type="text" class="form-control" id="tx-input-desc" placeholder="e.g. Chai, bike repair, cash wapas...">
-          </div>
-
-          <!-- Submit Button -->
-          <div class="form-group full-span-mobile">
-            <button type="submit" class="btn btn-primary" id="btn-submit-quick-tx" style="height:44px; width:100%;">
-              Jodein (Save)
-            </button>
-          </div>
-        </div>
-      </form>
-    </section>
-
-    <!-- Table Toolbar & Filters -->
-    <section class="table-toolbar">
-      <div class="table-filter-group">
-        <!-- Search in Ledger -->
-        <div style="position:relative; width:220px;">
-          <input type="text" class="form-control" id="tx-table-search" placeholder="Search entries..." style="padding-left:32px; font-size:0.85rem;">
-          <svg style="position:absolute; left:10px; top:50%; transform:translateY(-50%); color:var(--text-light);" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
-        </div>
-
-        <!-- Filter by Type -->
-        <select class="form-control" id="tx-filter-type" style="width:140px; font-size:0.85rem;">
-          <option value="all">Sabhi (All)</option>
-          <option value="credit">Sirf Credit</option>
-          <option value="debit">Sirf Debit</option>
-        </select>
-
-        <!-- Date Range: From & To -->
-        <input type="date" class="form-control" id="tx-filter-from" style="width:140px; font-size:0.85rem;" title="From Date">
-        <span style="color:var(--text-muted); font-size:0.8rem;">se</span>
-        <input type="date" class="form-control" id="tx-filter-to" style="width:140px; font-size:0.85rem;" title="To Date">
-        <button class="btn btn-secondary btn-sm" id="btn-reset-tx-filters" title="Reset Filters">Reset</button>
-      </div>
-
-      <!-- Sort Toggle -->
-      <button class="btn btn-secondary btn-sm" id="btn-toggle-sort">
-        <span id="sort-icon">⬇️</span>
-        <span id="sort-label">Naya Pehle (Newest First)</span>
-      </button>
-    </section>
-
-    <!-- Ledger Table -->
-    <section class="table-card">
-      <div class="table-responsive">
-        <table class="ledger-table" id="tx-ledger-table">
-          <thead>
-            <tr>
-              <th class="td-num">No.</th>
-              <th>Tarikh (Date)</th>
-              <th>Vivaran (Description)</th>
-              <th style="color:var(--red-main); text-align:right;">Debit (Unhone Liye)</th>
-              <th style="color:var(--green-main); text-align:right;">Credit (Mujhe Mile)</th>
-              <th style="text-align:right;">Running Balance</th>
-              <th style="text-align:right; width:80px;">Actions</th>
-            </tr>
-          </thead>
-          <tbody id="tx-table-body">
-            <!-- Dynamic rows -->
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Empty state inside table -->
-      <div class="empty-state" id="tx-empty-state" style="display:none; padding:40px 20px; text-align:center;">
-        <div style="font-size:2.5rem; margin-bottom:8px; opacity:0.6;">📝</div>
-        <div style="font-weight:700; font-size:1.1rem; margin-bottom:4px;">Koi Transaction Nahi Mila</div>
-        <div style="font-size:0.88rem; color:var(--text-muted);">Upar diye gaye form se pehli hisab entry jodein.</div>
-      </div>
-    </section>
-
-  </main>
+  </nav>
 
   <!-- ========================================================================
        MODALS
@@ -1439,151 +1435,133 @@
   <!-- Modal 1: Add / Edit Customer -->
   <div class="modal-backdrop" id="modal-customer">
     <div class="modal-card">
-      <div class="modal-header">
-        <h3 class="modal-title" id="modal-customer-title">Naya Customer Jodein</h3>
-        <button type="button" class="btn-icon" data-close-modal title="Close">&times;</button>
+      <div class="modal-head">
+        <h3 class="modal-title" id="modal-customer-title">नया ग्राहक जोड़ें</h3>
+        <button type="button" class="icon-btn" data-close-modal>&times;</button>
       </div>
       <form id="form-customer" onsubmit="return false;">
         <input type="hidden" id="cust-edit-id">
         <div class="modal-body">
           <div class="form-group">
-            <label class="form-label" for="modal-cust-name">Customer Ka Naam *</label>
-            <input type="text" class="form-control" id="modal-cust-name" placeholder="e.g. Ramesh Bhai, Amit Sharma..." required>
+            <label class="form-label" for="modal-cust-name">ग्राहक का नाम *</label>
+            <input type="text" class="form-input" id="modal-cust-name" placeholder="जैसे: रमेश भाई, अमित शर्मा..." required>
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="modal-cust-phone">Mobile / Phone Number</label>
-            <input type="tel" class="form-control" id="modal-cust-phone" placeholder="e.g. 9876543210">
+            <label class="form-label" for="modal-cust-phone">मोबाइल नंबर (वैकल्पिक)</label>
+            <input type="tel" class="form-input" id="modal-cust-phone" placeholder="जैसे: 9876543210">
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="modal-cust-note">Tippani (Note / Address)</label>
-            <input type="text" class="form-control" id="modal-cust-note" placeholder="e.g. Dukan ka hisab, Colony road...">
+            <label class="form-label" for="modal-cust-note">नोट / पता (वैकल्पिक)</label>
+            <input type="text" class="form-input" id="modal-cust-note" placeholder="जैसे: दुकान का हिसाब...">
           </div>
 
-          <div style="border-top:1px dashed var(--border-color); padding-top:12px; margin-top:4px;">
-            <div class="form-label" style="margin-bottom:8px;">Pehle Ka Balance (Opening Balance)</div>
+          <div style="border-top:1px dashed var(--border-subtle); padding-top:12px;">
+            <div class="form-label" style="margin-bottom:8px;">पहले का बैलेंस (Opening Balance)</div>
             <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
               <div class="form-group">
-                <label class="form-label" for="modal-cust-op-amount" style="font-size:0.75rem;">Opening Amount (₹)</label>
-                <input type="number" step="any" min="0" class="form-control" id="modal-cust-op-amount" value="0">
+                <label class="form-label" for="modal-cust-op-amount" style="font-size:0.7rem;">रकम (₹)</label>
+                <input type="number" step="any" min="0" class="form-input" id="modal-cust-op-amount" value="0">
               </div>
               <div class="form-group">
-                <label class="form-label" for="modal-cust-op-type" style="font-size:0.75rem;">Direction (Kism)</label>
-                <select class="form-control" id="modal-cust-op-type">
-                  <option value="credit">Credit (Mujhe Mile The)</option>
-                  <option value="debit">Debit (Unhone Liye The)</option>
+                <label class="form-label" for="modal-cust-op-type" style="font-size:0.7rem;">प्रकार</label>
+                <select class="form-input" id="modal-cust-op-type">
+                  <option value="credit">Credit (मुझे मिले थे)</option>
+                  <option value="debit">Debit (उन्होंने लिए थे)</option>
                 </select>
               </div>
             </div>
           </div>
+
+          <div class="info-alert-card">
+            💡 उदाहरण: अगर भाई ने शुरू में ₹50,000 दिए थे, तो Amount <strong>50000</strong> और प्रकार <strong>Credit</strong> चुनें।
+          </div>
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-close-modal>Cancel</button>
-          <button type="submit" class="btn btn-primary" id="btn-save-customer">Save Customer</button>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal>रद्द करें</button>
+          <button type="submit" class="btn btn-emerald" id="btn-save-customer">ग्राहक सेव करें</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Modal 2: Edit Existing Transaction -->
-  <div class="modal-backdrop" id="modal-edit-tx">
+  <!-- Modal 2: Add / Edit Transaction (Stitch Add Transaction Screen) -->
+  <div class="modal-backdrop" id="modal-transaction">
     <div class="modal-card">
-      <div class="modal-header">
-        <h3 class="modal-title">Transaction Me Sudhar Karein (Edit Entry)</h3>
-        <button type="button" class="btn-icon" data-close-modal title="Close">&times;</button>
+      <div class="modal-head">
+        <h3 class="modal-title" id="modal-tx-title">नया लेन-देन जोड़ें</h3>
+        <button type="button" class="icon-btn" data-close-modal>&times;</button>
       </div>
-      <form id="form-edit-tx" onsubmit="return false;">
-        <input type="hidden" id="edit-tx-id">
+      <form id="form-transaction" onsubmit="return false;">
+        <input type="hidden" id="tx-edit-id">
         <div class="modal-body">
+          <!-- Party Badge -->
+          <div style="background:var(--bg-input); border:1px solid var(--border-subtle); border-radius:10px; padding:10px 14px; display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-weight:700;" id="tx-modal-party-name">-</span>
+            <span class="tabular-nums" style="font-weight:800;" id="tx-modal-party-bal">₹0</span>
+          </div>
+
+          <!-- Credit / Debit Toggle -->
           <div class="form-group">
-            <label class="form-label">Type (Kism)</label>
-            <div class="tx-type-toggle">
-              <button type="button" class="tx-type-btn" id="modal-edit-toggle-credit">
+            <label class="form-label">लेन-देन का प्रकार</label>
+            <div class="type-toggle-wrap">
+              <button type="button" class="type-toggle-btn active-credit" id="modal-tx-credit">
                 <span>Credit (+)</span>
-                <small>Mujhe Mile</small>
+                <small>मुझे मिले</small>
               </button>
-              <button type="button" class="tx-type-btn" id="modal-edit-toggle-debit">
+              <button type="button" class="type-toggle-btn" id="modal-tx-debit">
                 <span>Debit (-)</span>
-                <small>Unhone Liye</small>
+                <small>उन्होंने लिए</small>
               </button>
             </div>
           </div>
 
+          <!-- Large Hero Amount Input -->
           <div class="form-group">
-            <label class="form-label" for="modal-edit-amount">Rakam (Amount ₹) *</label>
-            <input type="number" step="any" min="0.01" class="form-control" id="modal-edit-amount" required>
+            <label class="form-label" for="modal-tx-amount">रकम (Amount) *</label>
+            <div class="hero-amount-box">
+              <span class="hero-rupee">₹</span>
+              <input type="number" step="any" min="0.01" class="hero-amount-input tabular-nums" id="modal-tx-amount" placeholder="0" required>
+            </div>
           </div>
 
+          <!-- Date -->
           <div class="form-group">
-            <label class="form-label" for="modal-edit-date">Tarikh (Date) *</label>
-            <input type="date" class="form-control" id="modal-edit-date" required>
+            <label class="form-label" for="modal-tx-date">तारीख (Date) *</label>
+            <input type="date" class="form-input" id="modal-tx-date" required>
           </div>
 
+          <!-- Description -->
           <div class="form-group">
-            <label class="form-label" for="modal-edit-desc">Vivaran (Description / Reason)</label>
-            <input type="text" class="form-control" id="modal-edit-desc">
+            <label class="form-label" for="modal-tx-desc">विवरण / कारण (Description)</label>
+            <input type="text" class="form-input" id="modal-tx-desc" placeholder="जैसे: चाय, बाइक रिपेयर, नकद वापसी...">
           </div>
         </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-close-modal>Cancel</button>
-          <button type="submit" class="btn btn-primary" id="btn-save-edit-tx">Update Entry</button>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal>रद्द करें</button>
+          <button type="submit" class="btn btn-emerald" id="btn-save-tx">सेव करें</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Modal 3: Delete Confirmation -->
+  <!-- Modal 3: Confirm Delete -->
   <div class="modal-backdrop" id="modal-delete-confirm">
-    <div class="modal-card" style="max-width:440px;">
-      <div class="modal-header">
-        <h3 class="modal-title" style="color:var(--red-main);">Confirm Delete</h3>
-        <button type="button" class="btn-icon" data-close-modal title="Close">&times;</button>
+    <div class="modal-card" style="max-width:420px;">
+      <div class="modal-head">
+        <h3 class="modal-title text-crimson">पुष्टि करें (Confirm Delete)</h3>
+        <button type="button" class="icon-btn" data-close-modal>&times;</button>
       </div>
       <div class="modal-body">
         <p id="delete-confirm-message" style="font-size:0.95rem;"></p>
-        <div style="background-color:var(--red-bg); border:1px solid var(--red-border); color:var(--red-text); padding:10px 14px; border-radius:6px; font-size:0.82rem;">
-          ⚠️ Yeh action wapas nahi liya ja sakta.
+        <div style="background:var(--crimson-bg); border:1px solid var(--crimson-border); color:var(--crimson-text); padding:10px 12px; border-radius:8px; font-size:0.82rem;">
+          ⚠️ यह एक्शन वापस नहीं लिया जा सकता।
         </div>
       </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-close-modal>Cancel</button>
-        <button type="button" class="btn btn-red" id="btn-confirm-delete-action">Delete Karein</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 4: DBMS & Backup Center -->
-  <div class="modal-backdrop" id="modal-dbms-center">
-    <div class="modal-card" style="max-width:540px;">
-      <div class="modal-header">
-        <h3 class="modal-title">🗄️ Database Management System (DBMS)</h3>
-        <button type="button" class="btn-icon" data-close-modal title="Close">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div style="background:var(--bg-page); padding:12px 14px; border-radius:8px; font-size:0.86rem; border:1px solid var(--border-color);">
-          <strong>DBMS Status:</strong> <span style="color:var(--green-main); font-weight:700;">Active & Synced</span><br>
-          • <strong>Local Database File:</strong> <code>hisab_kitab_dbms.json</code><br>
-          • <strong>Engine:</strong> Relational Khata DBMS v2.1<br>
-          • <strong>Audit Trail:</strong> Auto-logged actions (Insert, Update, Delete)
-        </div>
-
-        <div style="display:flex; flex-direction:column; gap:8px;">
-          <button class="btn btn-primary" id="btn-modal-save-dbms-file">
-            💾 Download / Save DBMS File (hisab_kitab_dbms.json)
-          </button>
-          <button class="btn btn-secondary" id="btn-modal-load-dbms-file">
-            📂 Load / Open External DBMS File
-          </button>
-          <button class="btn btn-secondary" id="btn-modal-view-audit">
-            📜 View Database Audit Log History
-          </button>
-        </div>
-
-        <div id="audit-log-container" style="display:none; max-height:180px; overflow-y:auto; background:var(--bg-page); padding:10px; border-radius:6px; font-size:0.78rem; font-family:monospace; border:1px solid var(--border-color);"></div>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-close-modal>Close</button>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" data-close-modal>नहीं</button>
+        <button type="button" class="btn btn-crimson" id="btn-confirm-delete-action">हाँ, हटाएं</button>
       </div>
     </div>
   </div>
@@ -1592,16 +1570,12 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- ========================================================================
-       SCRIPTS: Load DBMS Engine & UI Controller
+       SCRIPTS: DBMS Engine & UI Controller
        ======================================================================== -->
   <script src="dbms.js"></script>
   <script>
-    /**
-     * ========================================================================
-     * CONTROLLER & APPLICATION LOGIC
-     * ========================================================================
-     */
     let appState = {
+      currentView: 'dashboard', // 'dashboard' | 'customer' | 'dbms'
       activeCustomerId: null,
       currentFilter: 'all',
       searchQuery: '',
@@ -1610,6 +1584,7 @@
       txFromDate: '',
       txToDate: '',
       txSortAsc: false,
+      txSelectedType: 'credit',
       pendingDeleteAction: null
     };
 
@@ -1620,7 +1595,6 @@
         maximumFractionDigits: 2,
         minimumFractionDigits: Number.isInteger(absVal) ? 0 : 2
       });
-
       if (withSign && num !== 0) {
         return (num > 0 ? '+ ' : '- ') + '₹' + formatted;
       }
@@ -1636,65 +1610,89 @@
           return d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
         }
         return dateStr;
-      } catch (e) {
-        return dateStr;
-      }
+      } catch (e) { return dateStr; }
     }
 
     function getTodayDateString() {
       const today = new Date();
-      const year = today.getFullYear();
-      const month = String(today.getMonth() + 1).padStart(2, '0');
-      const day = String(today.getDate()).padStart(2, '0');
-      return `${year}-${month}-${day}`;
+      return `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
     }
 
     function showToast(message, type = 'normal') {
       const container = document.getElementById('toast-container');
       const toast = document.createElement('div');
-      toast.className = `toast ${type === 'success' ? 'toast-success' : type === 'error' ? 'toast-error' : ''}`;
-      toast.innerHTML = `
-        <span>${type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️'}</span>
-        <span>${message}</span>
-      `;
+      toast.className = `toast ${type === 'error' ? 'err' : ''}`;
+      toast.innerHTML = `<span>${type === 'error' ? '❌' : '✅'}</span><span>${message}</span>`;
       container.appendChild(toast);
       setTimeout(() => {
         toast.style.opacity = '0';
-        toast.style.transform = 'translateY(10px)';
-        toast.style.transition = 'all 0.2s ease';
-        setTimeout(() => toast.remove(), 250);
-      }, 3500);
+        toast.style.transition = 'opacity 0.2s ease';
+        setTimeout(() => toast.remove(), 220);
+      }, 3200);
     }
 
     // =========================================================================
-    // RENDER: DASHBOARD VIEW
+    // NAVIGATION CONTROLLER
+    // =========================================================================
+    function switchView(viewName) {
+      appState.currentView = viewName;
+      document.querySelectorAll('.view-section').forEach(v => v.classList.remove('active'));
+      document.getElementById(`view-${viewName}`).classList.add('active');
+
+      // Bottom Nav Tabs
+      document.querySelectorAll('.nav-tab').forEach(t => {
+        t.classList.toggle('active', t.getAttribute('data-nav') === viewName);
+      });
+
+      const fab = document.getElementById('btn-open-add-customer');
+      const dualBar = document.getElementById('sticky-dual-bar');
+      const bottomNav = document.getElementById('bottom-nav');
+
+      if (viewName === 'customer') {
+        fab.style.display = 'none';
+        bottomNav.classList.add('hidden');
+        dualBar.classList.add('visible');
+        renderCustomerAccount();
+      } else if (viewName === 'dbms') {
+        fab.style.display = 'none';
+        dualBar.classList.remove('visible');
+        bottomNav.classList.remove('hidden');
+        renderDBMSView();
+      } else {
+        fab.style.display = 'inline-flex';
+        dualBar.classList.remove('visible');
+        bottomNav.classList.remove('hidden');
+        renderDashboard();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // RENDER: DASHBOARD
     // =========================================================================
     function renderDashboard() {
       const summary = DBMS.getDashboardSummary();
 
-      document.getElementById('stat-total-i-owe').textContent = formatINR(summary.totalIOwe);
-      document.getElementById('stat-total-they-owe').textContent = formatINR(summary.totalTheyOwe);
+      document.getElementById('stat-total-i-owe').textContent = '+' + formatINR(summary.totalIOwe);
+      document.getElementById('stat-total-they-owe').textContent = '-' + formatINR(summary.totalTheyOwe);
       document.getElementById('stat-total-customers').textContent = summary.totalCustomers;
 
-      const netElem = document.getElementById('stat-net-difference');
+      const netEl = document.getElementById('stat-net-difference');
       if (summary.netDifference > 0) {
-        netElem.textContent = formatINR(summary.netDifference) + ' (Dene Hain)';
-        netElem.className = 'stat-value val-green';
+        netEl.textContent = '+' + formatINR(summary.netDifference);
+        netEl.className = 'net-hero-amount tabular-nums text-emerald';
       } else if (summary.netDifference < 0) {
-        netElem.textContent = formatINR(Math.abs(summary.netDifference)) + ' (Lene Hain)';
-        netElem.className = 'stat-value val-red';
+        netEl.textContent = '-' + formatINR(Math.abs(summary.netDifference));
+        netEl.className = 'net-hero-amount tabular-nums text-crimson';
       } else {
-        netElem.textContent = '₹0 (Barabar)';
-        netElem.className = 'stat-value val-neutral';
+        netEl.textContent = '₹0';
+        netEl.className = 'net-hero-amount tabular-nums';
       }
 
       const q = appState.searchQuery.trim().toLowerCase();
       const filtered = summary.customerSummaries.filter(c => {
-        const matchName = c.name.toLowerCase().includes(q);
-        const matchPhone = (c.phone || '').toLowerCase().includes(q);
-        const matchNote = (c.note || '').toLowerCase().includes(q);
-        if (q && !matchName && !matchPhone && !matchNote) return false;
-
+        const match = !q || c.name.toLowerCase().includes(q) || (c.phone || '').toLowerCase().includes(q) || (c.note || '').toLowerCase().includes(q);
+        if (!match) return false;
         if (appState.currentFilter === 'i-owe') return c.netBalance > 0;
         if (appState.currentFilter === 'they-owe') return c.netBalance < 0;
         if (appState.currentFilter === 'settled') return c.netBalance === 0;
@@ -1710,208 +1708,152 @@
       } else {
         empty.style.display = 'none';
         grid.innerHTML = filtered.map(c => {
-          let badgeClass = 'badge-neutral';
-          let badgeTitle = 'Hisab Barabar';
-          let badgeAmtText = '₹0';
+          let balClass = '';
+          let statusText = 'हिसाब बराबर';
+          let balText = '₹0';
 
           if (c.netBalance > 0) {
-            badgeClass = 'badge-green';
-            badgeTitle = 'Mujhe dene hain';
-            badgeAmtText = formatINR(c.netBalance);
+            balClass = 'text-emerald';
+            statusText = 'मुझे देने हैं';
+            balText = '+' + formatINR(c.netBalance);
           } else if (c.netBalance < 0) {
-            badgeClass = 'badge-red';
-            badgeTitle = 'Unse lene hain';
-            badgeAmtText = formatINR(Math.abs(c.netBalance));
+            balClass = 'text-crimson';
+            statusText = 'मुझे लेने हैं';
+            balText = '-' + formatINR(Math.abs(c.netBalance));
           }
 
           const initials = c.name ? c.name.trim().charAt(0).toUpperCase() : '?';
+          const metaLine = c.phone ? `📱 ${c.phone} • ${c.transactionsCount} एंट्री` : `${c.transactionsCount} एंट्री`;
 
           return `
-            <div class="customer-card" data-customer-id="${c.id}">
-              <div class="cust-card-top">
-                <div class="cust-info">
-                  <div class="cust-avatar">${initials}</div>
-                  <div class="cust-details">
-                    <div class="cust-name" title="${c.name}">${c.name}</div>
-                    ${c.phone ? `<div class="cust-phone">📱 ${c.phone}</div>` : ''}
-                    ${c.note ? `<div class="cust-note" title="${c.note}">${c.note}</div>` : ''}
-                  </div>
+            <div class="party-card" data-customer-id="${c.id}">
+              <div class="party-left">
+                <div class="party-avatar">${initials}</div>
+                <div class="party-info">
+                  <div class="party-name">${c.name}</div>
+                  <div class="party-meta">${metaLine}</div>
                 </div>
               </div>
-
-              <div class="cust-card-bottom">
-                <div class="cust-tx-count">
-                  ${c.transactionsCount} ${c.transactionsCount === 1 ? 'entry' : 'entries'}
-                </div>
-                <div class="balance-badge ${badgeClass}">
-                  <span class="badge-label">${badgeTitle}</span>
-                  <span class="badge-amount">${badgeAmtText}</span>
-                </div>
+              <div class="party-right">
+                <div class="party-balance tabular-nums ${balClass}">${balText}</div>
+                <div class="party-status-text ${balClass}">${statusText}</div>
               </div>
             </div>
           `;
         }).join('');
 
-        grid.querySelectorAll('.customer-card').forEach(card => {
+        grid.querySelectorAll('.party-card').forEach(card => {
           card.addEventListener('click', () => {
-            const id = card.getAttribute('data-customer-id');
-            openCustomerAccount(id);
+            appState.activeCustomerId = card.getAttribute('data-customer-id');
+            switchView('customer');
           });
         });
       }
     }
 
     // =========================================================================
-    // RENDER: CUSTOMER ACCOUNT VIEW
+    // RENDER: CUSTOMER LEDGER
     // =========================================================================
-    function openCustomerAccount(customerId) {
-      appState.activeCustomerId = customerId;
-      document.getElementById('view-dashboard').classList.remove('active');
-      document.getElementById('view-customer').classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      document.getElementById('tx-input-amount').value = '';
-      document.getElementById('tx-input-desc').value = '';
-      document.getElementById('tx-input-date').value = getTodayDateString();
-      setQuickTxType('credit');
-
-      renderCustomerAccount();
-    }
-
     function renderCustomerAccount() {
       const details = DBMS.getCustomerDetails(appState.activeCustomerId);
       if (!details) {
-        document.getElementById('view-customer').classList.remove('active');
-        document.getElementById('view-dashboard').classList.add('active');
-        renderDashboard();
+        switchView('dashboard');
         return;
       }
 
       document.getElementById('acct-cust-name').textContent = details.name;
-      document.getElementById('acct-cust-phone').textContent = details.phone ? `📱 ${details.phone}` : '📱 Phone: -';
-      document.getElementById('acct-cust-note').textContent = details.note ? `📝 ${details.note}` : '📝 No note';
-      document.getElementById('acct-cust-created').textContent = `🗓️ Shuru: ${formatDateReadable(new Date(details.createdAt || Date.now()).toISOString().split('T')[0])}`;
-
-      const netBanner = document.getElementById('acct-net-banner');
-      const netLabel = document.getElementById('acct-net-label');
-      const netAmount = document.getElementById('acct-net-amount');
-      const netExp = document.getElementById('acct-net-explanation');
+      document.getElementById('acct-cust-phone').textContent = details.phone ? `📱 ${details.phone}` : '📱 मोबाइल नंबर नहीं';
+      document.getElementById('acct-cust-note').textContent = details.note ? `📝 ${details.note}` : '';
       document.getElementById('acct-tx-count').textContent = details.transactionsCount;
 
+      const banner = document.getElementById('acct-net-banner');
+      const netAmount = document.getElementById('acct-net-amount');
+      const netLabel = document.getElementById('acct-net-label');
+      const netExp = document.getElementById('acct-net-explanation');
+
       if (details.netBalance > 0) {
-        netBanner.className = 'net-balance-banner net-banner-green';
-        netLabel.textContent = '🟢 Mujhe unko dene hain';
+        banner.className = 'audited-hero-card border-emerald';
+        netAmount.className = 'audited-balance-val tabular-nums text-emerald';
         netAmount.textContent = formatINR(details.netBalance);
-        netExp.textContent = `Aapko yeh rakam ${details.name} ko wapas deni bachi hai.`;
+        netLabel.className = 'audited-status-badge run-emerald';
+        netLabel.textContent = '🟢 मुझे इनको देने हैं';
+        netExp.textContent = `${details.name} ने आपको ज़्यादा पैसे दिए हैं।`;
       } else if (details.netBalance < 0) {
-        netBanner.className = 'net-balance-banner net-banner-red';
-        netLabel.textContent = '🔴 Unse mujhe lene hain';
+        banner.className = 'audited-hero-card border-crimson';
+        netAmount.className = 'audited-balance-val tabular-nums text-crimson';
         netAmount.textContent = formatINR(Math.abs(details.netBalance));
-        netExp.textContent = `${details.name} se aapko yeh bachi hui rakam leni hai.`;
+        netLabel.className = 'audited-status-badge run-crimson';
+        netLabel.textContent = '🔴 इनसे मुझे लेने हैं';
+        netExp.textContent = `${details.name} ने आपसे ज़्यादा पैसे लिए हैं।`;
       } else {
-        netBanner.className = 'net-balance-banner net-banner-neutral';
-        netLabel.textContent = '⚖️ Hisab Barabar (Settled)';
+        banner.className = 'audited-hero-card';
+        netAmount.className = 'audited-balance-val tabular-nums';
         netAmount.textContent = '₹0';
-        netExp.textContent = 'Hisab barabar hai. Koi lena-dena baaki nahi hai.';
+        netLabel.className = 'audited-status-badge run-neutral';
+        netLabel.textContent = '⚖️ हिसाब बराबर';
+        netExp.textContent = 'कोई बकाया शेष नहीं है।';
       }
 
-      const opDirText = details.openingBalance > 0 
-        ? (details.openingBalanceType === 'credit' ? 'Credit (Mujhe Mile The)' : 'Debit (Unhone Liye The)') 
-        : 'Zero Opening';
       document.getElementById('acct-sum-opening').textContent = formatINR(details.openingBalance);
-      document.getElementById('acct-sum-opening-type').textContent = opDirText;
+      document.getElementById('acct-sum-opening-type').textContent = details.openingBalance > 0
+        ? (details.openingBalanceType === 'credit' ? 'Credit (मिले थे)' : 'Debit (लिए थे)')
+        : 'शून्य';
       document.getElementById('acct-sum-credit').textContent = formatINR(details.totalCredit);
       document.getElementById('acct-sum-debit').textContent = formatINR(details.totalDebit);
 
       const search = appState.txSearchQuery.toLowerCase().trim();
       let displayTx = details.processedTransactions.filter(tx => {
-        const matchDesc = (tx.desc || '').toLowerCase().includes(search);
-        const matchAmt = String(tx.amount).includes(search);
-        if (search && !matchDesc && !matchAmt) return false;
-
+        if (search && !(tx.desc || '').toLowerCase().includes(search) && !String(tx.amount).includes(search)) return false;
         if (appState.txTypeFilter !== 'all' && tx.type !== appState.txTypeFilter) return false;
         if (appState.txFromDate && tx.date < appState.txFromDate) return false;
         if (appState.txToDate && tx.date > appState.txToDate) return false;
         return true;
       });
 
-      if (appState.txSortAsc) {
-        displayTx.sort((a, b) => a.serialNo - b.serialNo);
-      } else {
-        displayTx.sort((a, b) => b.serialNo - a.serialNo);
-      }
+      displayTx.sort((a, b) => appState.txSortAsc ? a.serialNo - b.serialNo : b.serialNo - a.serialNo);
 
       const tbody = document.getElementById('tx-table-body');
-      const tableEmpty = document.getElementById('tx-empty-state');
+      const empty = document.getElementById('tx-empty-state');
 
       if (displayTx.length === 0 && details.openingBalance === 0) {
         tbody.innerHTML = '';
-        tableEmpty.style.display = 'block';
+        empty.style.display = 'block';
       } else {
-        tableEmpty.style.display = 'none';
-        let rowsHtml = '';
+        empty.style.display = 'none';
+        let html = '';
 
-        const showOpeningRow = details.openingBalance > 0;
-        const openingRowHtml = showOpeningRow ? `
-          <tr class="opening-balance-row">
-            <td class="td-num">0</td>
-            <td class="td-date">-</td>
-            <td class="td-desc">
-              <strong>Opening Balance (${details.openingBalanceType === 'credit' ? 'Credit: Mujhe Mile The' : 'Debit: Unhone Liye The'})</strong>
-            </td>
-            <td style="text-align:right;" class="amount-cell ${details.openingBalanceType === 'debit' ? 'amount-debit' : ''}">
-              ${details.openingBalanceType === 'debit' ? formatINR(details.openingBalance) : '-'}
-            </td>
-            <td style="text-align:right;" class="amount-cell ${details.openingBalanceType === 'credit' ? 'amount-credit' : ''}">
-              ${details.openingBalanceType === 'credit' ? formatINR(details.openingBalance) : '-'}
-            </td>
-            <td style="text-align:right;">
-              <span class="balance-pill ${details.openingContribution > 0 ? 'pill-green' : details.openingContribution < 0 ? 'pill-red' : 'pill-neutral'}">
-                ${details.openingContribution > 0 ? '🟢 ' : details.openingContribution < 0 ? '🔴 ' : ''}${formatINR(Math.abs(details.openingContribution))}
-              </span>
-            </td>
+        const showOp = details.openingBalance > 0;
+        const opHtml = showOp ? `
+          <tr style="background:var(--bg-input);">
+            <td style="color:var(--text-dim); font-weight:700;">#0</td>
+            <td>-</td>
+            <td><strong>Opening Balance</strong> (${details.openingBalanceType === 'credit' ? 'Credit: मिले थे' : 'Debit: लिए थे'})</td>
+            <td style="text-align:right;" class="tabular-nums text-crimson">${details.openingBalanceType === 'debit' ? formatINR(details.openingBalance) : '-'}</td>
+            <td style="text-align:right;" class="tabular-nums text-emerald">${details.openingBalanceType === 'credit' ? formatINR(details.openingBalance) : '-'}</td>
+            <td style="text-align:right;"><span class="run-pill ${details.openingContribution > 0 ? 'run-emerald' : 'run-crimson'}">${formatINR(Math.abs(details.openingContribution))}</span></td>
             <td></td>
           </tr>
         ` : '';
 
-        if (appState.txSortAsc && showOpeningRow) rowsHtml += openingRowHtml;
+        if (appState.txSortAsc && showOp) html += opHtml;
 
-        rowsHtml += displayTx.map(tx => {
-          const isCredit = tx.type === 'credit';
-          let pillClass = 'pill-neutral';
-          let pillPrefix = '';
-          if (tx.runningBalance > 0) {
-            pillClass = 'pill-green';
-            pillPrefix = '🟢 ';
-          } else if (tx.runningBalance < 0) {
-            pillClass = 'pill-red';
-            pillPrefix = '🔴 ';
-          }
-
+        html += displayTx.map(tx => {
+          const isCr = tx.type === 'credit';
+          const pillCls = tx.runningBalance > 0 ? 'run-emerald' : tx.runningBalance < 0 ? 'run-crimson' : 'run-neutral';
           return `
             <tr>
-              <td class="td-num">#${tx.serialNo}</td>
-              <td class="td-date">${formatDateReadable(tx.date)}</td>
-              <td class="td-desc">
-                ${tx.desc ? tx.desc : '<span style="color:var(--text-light); font-style:italic;">No description</span>'}
-              </td>
-              <td style="text-align:right;" class="amount-cell ${!isCredit ? 'amount-debit' : ''}">
-                ${!isCredit ? '- ' + formatINR(tx.amount) : '-'}
-              </td>
-              <td style="text-align:right;" class="amount-cell ${isCredit ? 'amount-credit' : ''}">
-                ${isCredit ? '+ ' + formatINR(tx.amount) : '-'}
-              </td>
-              <td style="text-align:right;">
-                <span class="balance-pill ${pillClass}">
-                  ${pillPrefix}${formatINR(Math.abs(tx.runningBalance))}
-                </span>
-              </td>
+              <td style="color:var(--text-dim); font-weight:600;">#${tx.serialNo}</td>
+              <td style="white-space:nowrap;">${formatDateReadable(tx.date)}</td>
+              <td>${tx.desc || '<span style="color:var(--text-dim); font-style:italic;">बिना विवरण</span>'}</td>
+              <td style="text-align:right; font-weight:700;" class="tabular-nums ${!isCr ? 'text-crimson' : ''}">${!isCr ? '- ' + formatINR(tx.amount) : '-'}</td>
+              <td style="text-align:right; font-weight:700;" class="tabular-nums ${isCr ? 'text-emerald' : ''}">${isCr ? '+ ' + formatINR(tx.amount) : '-'}</td>
+              <td style="text-align:right;"><span class="run-pill ${pillCls} tabular-nums">${formatINR(Math.abs(tx.runningBalance))}</span></td>
               <td>
                 <div class="row-actions">
-                  <button class="row-btn btn-edit-tx" data-tx-id="${tx.id}" title="Edit Transaction">
+                  <button class="row-icon-btn btn-edit-tx" data-tx-id="${tx.id}" title="Edit">
                     <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
                   </button>
-                  <button class="row-btn btn-delete btn-delete-tx" data-tx-id="${tx.id}" title="Delete Transaction">
+                  <button class="row-icon-btn del btn-delete-tx" data-tx-id="${tx.id}" title="Delete">
                     <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
                   </button>
                 </div>
@@ -1920,12 +1862,11 @@
           `;
         }).join('');
 
-        if (!appState.txSortAsc && showOpeningRow) rowsHtml += openingRowHtml;
-
-        tbody.innerHTML = rowsHtml;
+        if (!appState.txSortAsc && showOp) html += opHtml;
+        tbody.innerHTML = html;
 
         tbody.querySelectorAll('.btn-edit-tx').forEach(btn => {
-          btn.addEventListener('click', () => openEditTxModal(btn.getAttribute('data-tx-id')));
+          btn.addEventListener('click', () => openTransactionModal('edit', btn.getAttribute('data-tx-id')));
         });
         tbody.querySelectorAll('.btn-delete-tx').forEach(btn => {
           btn.addEventListener('click', () => confirmDeleteTransaction(btn.getAttribute('data-tx-id')));
@@ -1933,120 +1874,93 @@
       }
     }
 
+    // =========================================================================
+    // RENDER: DBMS VIEW
+    // =========================================================================
+    function renderDBMSView() {
+      const summary = DBMS.getDashboardSummary();
+      document.getElementById('dbms-stat-parties').textContent = summary.totalCustomers;
+      document.getElementById('dbms-stat-entries').textContent = summary.totalTransactions;
+
+      const box = document.getElementById('audit-log-container');
+      const logs = DBMS.data.tables.audit_logs || [];
+      box.innerHTML = logs.slice(0, 40).map(l =>
+        `<div style="padding:3px 0; border-bottom:1px solid var(--border-subtle);">[${new Date(l.timestamp).toLocaleTimeString()}] <strong style="color:var(--emerald-text);">${l.action}:</strong> ${l.details}</div>`
+      ).join('') || '<div>अभी कोई ऑडिट लॉग नहीं है।</div>';
+    }
+
     function renderAll() {
-      if (document.getElementById('view-customer').classList.contains('active')) {
-        renderCustomerAccount();
-      } else {
-        renderDashboard();
-      }
+      if (appState.currentView === 'customer') renderCustomerAccount();
+      else if (appState.currentView === 'dbms') renderDBMSView();
+      else renderDashboard();
     }
 
     // =========================================================================
-    // TRANSACTION CONTROLS
+    // MODALS: TRANSACTION ADD / EDIT
     // =========================================================================
-    let quickTxSelectedType = 'credit';
-    function setQuickTxType(type) {
-      quickTxSelectedType = type;
-      const creditBtn = document.getElementById('toggle-type-credit');
-      const debitBtn = document.getElementById('toggle-type-debit');
-      if (type === 'credit') {
-        creditBtn.className = 'tx-type-btn active-credit';
-        debitBtn.className = 'tx-type-btn';
-      } else {
-        creditBtn.className = 'tx-type-btn';
-        debitBtn.className = 'tx-type-btn active-debit';
-      }
+    function setModalTxType(type) {
+      appState.txSelectedType = type;
+      const crBtn = document.getElementById('modal-tx-credit');
+      const drBtn = document.getElementById('modal-tx-debit');
+      crBtn.className = type === 'credit' ? 'type-toggle-btn active-credit' : 'type-toggle-btn';
+      drBtn.className = type === 'debit' ? 'type-toggle-btn active-debit' : 'type-toggle-btn';
     }
 
-    function handleAddQuickTx() {
-      if (!appState.activeCustomerId) return;
+    function openTransactionModal(modeOrType, txId = null) {
+      const details = DBMS.getCustomerDetails(appState.activeCustomerId);
+      if (!details) return;
 
-      const amtInput = document.getElementById('tx-input-amount');
-      const dateInput = document.getElementById('tx-input-date');
-      const descInput = document.getElementById('tx-input-desc');
+      document.getElementById('tx-modal-party-name').textContent = details.name;
+      const balEl = document.getElementById('tx-modal-party-bal');
+      balEl.textContent = details.netBalance > 0 ? '+' + formatINR(details.netBalance) : details.netBalance < 0 ? '-' + formatINR(Math.abs(details.netBalance)) : '₹0';
+      balEl.className = 'tabular-nums ' + (details.netBalance > 0 ? 'text-emerald' : details.netBalance < 0 ? 'text-crimson' : '');
 
-      const amount = parseFloat(amtInput.value);
-      const date = dateInput.value;
-      const desc = descInput.value.trim();
+      if (modeOrType === 'edit' && txId) {
+        const tx = DBMS.data.tables.transactions.find(t => t.id === txId);
+        if (!tx) return;
+        document.getElementById('modal-tx-title').textContent = 'लेन-देन में सुधार करें';
+        document.getElementById('tx-edit-id').value = tx.id;
+        document.getElementById('modal-tx-amount').value = tx.amount;
+        document.getElementById('modal-tx-date').value = tx.date;
+        document.getElementById('modal-tx-desc').value = tx.desc || '';
+        setModalTxType(tx.type);
+      } else {
+        document.getElementById('modal-tx-title').textContent = 'नया लेन-देन जोड़ें';
+        document.getElementById('tx-edit-id').value = '';
+        document.getElementById('modal-tx-amount').value = '';
+        document.getElementById('modal-tx-date').value = getTodayDateString();
+        document.getElementById('modal-tx-desc').value = '';
+        setModalTxType(modeOrType === 'debit' ? 'debit' : 'credit');
+      }
+
+      openModal('modal-transaction');
+      setTimeout(() => document.getElementById('modal-tx-amount').focus(), 120);
+    }
+
+    function handleSaveTransaction() {
+      const txId = document.getElementById('tx-edit-id').value;
+      const amount = parseFloat(document.getElementById('modal-tx-amount').value);
+      const date = document.getElementById('modal-tx-date').value;
+      const desc = document.getElementById('modal-tx-desc').value.trim();
 
       if (!amount || amount <= 0) {
-        showToast('Kripya sahi rakam (amount > 0) dalein.', 'error');
-        amtInput.focus();
+        showToast('कृपया सही रकम (0 से अधिक) दर्ज करें।', 'error');
         return;
       }
       if (!date) {
-        showToast('Tarikh (Date) zaroori hai.', 'error');
-        dateInput.focus();
+        showToast('तारीख चुनना ज़रूरी है।', 'error');
         return;
       }
 
       try {
-        DBMS.insertTransaction(appState.activeCustomerId, {
-          type: quickTxSelectedType,
-          amount: amount,
-          date: date,
-          desc: desc
-        });
-
-        amtInput.value = '';
-        descInput.value = '';
-        amtInput.focus();
-        showToast(`${quickTxSelectedType === 'credit' ? 'Credit (+)' : 'Debit (-)'} ₹${amount} jod diya gaya.`, 'success');
-      } catch (err) {
-        showToast(err.message, 'error');
-      }
-    }
-
-    // =========================================================================
-    // EDIT TRANSACTION MODAL
-    // =========================================================================
-    let editTxSelectedType = 'credit';
-    function setEditTxType(type) {
-      editTxSelectedType = type;
-      const creditBtn = document.getElementById('modal-edit-toggle-credit');
-      const debitBtn = document.getElementById('modal-edit-toggle-debit');
-      if (type === 'credit') {
-        creditBtn.className = 'tx-type-btn active-credit';
-        debitBtn.className = 'tx-type-btn';
-      } else {
-        creditBtn.className = 'tx-type-btn';
-        debitBtn.className = 'tx-type-btn active-debit';
-      }
-    }
-
-    function openEditTxModal(txId) {
-      const tx = DBMS.data.tables.transactions.find(t => t.id === txId);
-      if (!tx) return;
-
-      document.getElementById('edit-tx-id').value = tx.id;
-      document.getElementById('modal-edit-amount').value = tx.amount;
-      document.getElementById('modal-edit-date').value = tx.date;
-      document.getElementById('modal-edit-desc').value = tx.desc || '';
-      setEditTxType(tx.type);
-
-      openModal('modal-edit-tx');
-    }
-
-    function handleSaveEditTx() {
-      const txId = document.getElementById('edit-tx-id').value;
-      const amount = parseFloat(document.getElementById('modal-edit-amount').value);
-      const date = document.getElementById('modal-edit-date').value;
-      const desc = document.getElementById('modal-edit-desc').value.trim();
-
-      if (!amount || amount <= 0 || !date) {
-        showToast('Rakam aur tarikh zaroori hai.', 'error');
-        return;
-      }
-
-      try {
-        DBMS.updateTransaction(txId, {
-          type: editTxSelectedType,
-          amount: amount,
-          date: date,
-          desc: desc
-        });
-        closeModal('modal-edit-tx');
-        showToast('Transaction update ho gaya.', 'success');
+        if (txId) {
+          DBMS.updateTransaction(txId, { type: appState.txSelectedType, amount, date, desc });
+          showToast('लेन-देन अपडेट हो गया।');
+        } else {
+          DBMS.insertTransaction(appState.activeCustomerId, { type: appState.txSelectedType, amount, date, desc });
+          showToast(`${appState.txSelectedType === 'credit' ? 'Credit (+)' : 'Debit (-)'} ${formatINR(amount)} सेव हो गया।`);
+        }
+        closeModal('modal-transaction');
       } catch (err) {
         showToast(err.message, 'error');
       }
@@ -2055,20 +1969,19 @@
     function confirmDeleteTransaction(txId) {
       const tx = DBMS.data.tables.transactions.find(t => t.id === txId);
       if (!tx) return;
-
-      document.getElementById('delete-confirm-message').textContent = `Kya aap sach me Tarikh ${tx.date} ki ₹${tx.amount} wali entry delete karna chahte hain?`;
+      document.getElementById('delete-confirm-message').textContent = `क्या आप तारीख ${tx.date} की ${formatINR(tx.amount)} वाली एंट्री डिलीट करना चाहते हैं?`;
       appState.pendingDeleteAction = () => {
         DBMS.deleteTransaction(txId);
-        showToast('Entry delete kar di gayi.', 'success');
+        showToast('एंट्री हटा दी गई।');
       };
       openModal('modal-delete-confirm');
     }
 
     // =========================================================================
-    // CUSTOMER MANAGEMENT
+    // MODALS: CUSTOMER ADD / EDIT / DELETE
     // =========================================================================
     function openAddCustomerModal() {
-      document.getElementById('modal-customer-title').textContent = 'Naya Customer Jodein';
+      document.getElementById('modal-customer-title').textContent = 'नया ग्राहक जोड़ें';
       document.getElementById('cust-edit-id').value = '';
       document.getElementById('modal-cust-name').value = '';
       document.getElementById('modal-cust-phone').value = '';
@@ -2076,14 +1989,13 @@
       document.getElementById('modal-cust-op-amount').value = '0';
       document.getElementById('modal-cust-op-type').value = 'credit';
       openModal('modal-customer');
-      setTimeout(() => document.getElementById('modal-cust-name').focus(), 150);
+      setTimeout(() => document.getElementById('modal-cust-name').focus(), 120);
     }
 
     function openEditCustomerModal() {
       const cust = DBMS.getCustomerById(appState.activeCustomerId);
       if (!cust) return;
-
-      document.getElementById('modal-customer-title').textContent = 'Customer Details Me Sudhar';
+      document.getElementById('modal-customer-title').textContent = 'ग्राहक विवरण संपादित करें';
       document.getElementById('cust-edit-id').value = cust.id;
       document.getElementById('modal-cust-name').value = cust.name;
       document.getElementById('modal-cust-phone').value = cust.phone || '';
@@ -2102,7 +2014,7 @@
       const opType = document.getElementById('modal-cust-op-type').value;
 
       if (!name) {
-        showToast('Customer ka naam zaroori hai.', 'error');
+        showToast('ग्राहक का नाम दर्ज करना ज़रूरी है।', 'error');
         return;
       }
 
@@ -2110,12 +2022,13 @@
         if (id) {
           DBMS.updateCustomer(id, { name, phone, note, openingBalance: opAmount, openingBalanceType: opType });
           closeModal('modal-customer');
-          showToast('Customer update ho gaya.', 'success');
+          showToast('ग्राहक विवरण अपडेट हो गया।');
         } else {
           const newC = DBMS.insertCustomer({ name, phone, note, openingBalance: opAmount, openingBalanceType: opType });
           closeModal('modal-customer');
-          showToast(`Customer "${name}" safaltapurvak joda gaya!`, 'success');
-          openCustomerAccount(newC.id);
+          showToast(`"${name}" का खाता बन गया!`);
+          appState.activeCustomerId = newC.id;
+          switchView('customer');
         }
       } catch (err) {
         showToast(err.message, 'error');
@@ -2125,47 +2038,40 @@
     function confirmDeleteCustomer() {
       const cust = DBMS.getCustomerById(appState.activeCustomerId);
       if (!cust) return;
-
-      document.getElementById('delete-confirm-message').textContent = `Kya aap sach me customer "${cust.name}" aur unke sabhi hisab ko delete karna chahte hain?`;
+      document.getElementById('delete-confirm-message').textContent = `क्या आप "${cust.name}" और उनके सभी लेन-देन को स्थायी रूप से हटाना चाहते हैं?`;
       appState.pendingDeleteAction = () => {
         DBMS.deleteCustomer(cust.id);
         appState.activeCustomerId = null;
-        document.getElementById('view-customer').classList.remove('active');
-        document.getElementById('view-dashboard').classList.add('active');
-        showToast(`Customer "${cust.name}" delete ho gaya.`, 'success');
+        switchView('dashboard');
+        showToast(`"${cust.name}" का खाता हटा दिया गया।`);
       };
       openModal('modal-delete-confirm');
     }
 
     // =========================================================================
-    // EXPORT & DBMS FILE HANDLING
+    // EXPORT & IMPORT
     // =========================================================================
     function exportDBMSFile() {
       const dataStr = DBMS.exportDatabase();
       const blob = new Blob([dataStr], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
-      const timestamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
       link.href = url;
-      link.download = `hisab_kitab_dbms_${timestamp}.json`;
+      link.download = `hisab_kitab_dbms_${getTodayDateString()}.json`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
-      showToast('DBMS Database file download ho gayi!', 'success');
+      showToast('DBMS डेटाबेस बैकअप डाउनलोड हो गया!');
     }
 
     function handleImportFile(e) {
       const file = e.target.files[0];
       if (!file) return;
-
       const reader = new FileReader();
       reader.onload = function(evt) {
         const res = DBMS.importDatabase(evt.target.result, 'replace');
-        if (res.success) {
-          showToast('DBMS Database restore ho gaya!', 'success');
-        } else {
-          showToast('Import Error: ' + res.error, 'error');
-        }
+        if (res.success) showToast('DBMS डेटाबेस सफलतापूर्वक रीस्टोर हो गया!');
+        else showToast('Import त्रुटि: ' + res.error, 'error');
       };
       reader.readAsText(file);
       e.target.value = '';
@@ -2184,12 +2090,9 @@
       if (details.openingBalance > 0) {
         csv += `0,Opening,Opening Balance,${details.openingBalanceType === 'debit' ? details.openingBalance : 0},${details.openingBalanceType === 'credit' ? details.openingBalance : 0},${details.openingContribution}\n`;
       }
-
       details.processedTransactions.forEach(t => {
         const cleanDesc = `"${(t.desc || '').replace(/"/g, '""')}"`;
-        const debit = t.type === 'debit' ? t.amount : 0;
-        const credit = t.type === 'credit' ? t.amount : 0;
-        csv += `${t.serialNo},${t.date},${cleanDesc},${debit},${credit},${t.runningBalance}\n`;
+        csv += `${t.serialNo},${t.date},${cleanDesc},${t.type === 'debit' ? t.amount : 0},${t.type === 'credit' ? t.amount : 0},${t.runningBalance}\n`;
       });
 
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
@@ -2200,73 +2103,63 @@
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
-      showToast('CSV download ho gayi.', 'success');
+      showToast('Excel CSV डाउनलोड हो गई।');
     }
 
-    function openModal(id) {
-      const m = document.getElementById(id);
-      if (m) m.classList.add('open');
-    }
-    function closeModal(id) {
-      const m = document.getElementById(id);
-      if (m) m.classList.remove('open');
-    }
+    function openModal(id) { document.getElementById(id)?.classList.add('open'); }
+    function closeModal(id) { document.getElementById(id)?.classList.remove('open'); }
 
     function initTheme() {
-      const saved = localStorage.getItem('hisab_kitab_theme') || 'light';
+      const saved = localStorage.getItem('hisab_kitab_theme') || 'dark';
       setTheme(saved);
     }
+
     function setTheme(t) {
       document.documentElement.setAttribute('data-theme', t);
       localStorage.setItem('hisab_kitab_theme', t);
-      const sun = document.getElementById('theme-icon-sun');
-      const moon = document.getElementById('theme-icon-moon');
-      if (t === 'dark') {
-        sun.style.display = 'none';
-        moon.style.display = 'block';
-      } else {
-        sun.style.display = 'block';
-        moon.style.display = 'none';
-      }
+      document.getElementById('theme-icon-sun').style.display = t === 'dark' ? 'block' : 'none';
+      document.getElementById('theme-icon-moon').style.display = t === 'dark' ? 'none' : 'block';
     }
 
     // =========================================================================
-    // INITIALIZATION
+    // INIT & EVENT BINDINGS
     // =========================================================================
     document.addEventListener('DOMContentLoaded', () => {
       initTheme();
       DBMS.init();
       DBMS.onChange(() => renderAll());
-      renderAll();
+      renderDashboard();
 
+      // Brand & Nav
       document.getElementById('brand-logo').addEventListener('click', (e) => {
         e.preventDefault();
-        document.getElementById('view-customer').classList.remove('active');
-        document.getElementById('view-dashboard').classList.add('active');
         appState.activeCustomerId = null;
-        renderDashboard();
+        switchView('dashboard');
+      });
+
+      document.querySelectorAll('.nav-tab').forEach(tab => {
+        tab.addEventListener('click', () => switchView(tab.getAttribute('data-nav')));
       });
 
       document.getElementById('btn-back-to-dashboard').addEventListener('click', () => {
-        document.getElementById('view-customer').classList.remove('active');
-        document.getElementById('view-dashboard').classList.add('active');
         appState.activeCustomerId = null;
-        renderDashboard();
+        switchView('dashboard');
       });
 
       document.getElementById('theme-toggle').addEventListener('click', () => {
-        const cur = document.documentElement.getAttribute('data-theme') || 'light';
+        const cur = document.documentElement.getAttribute('data-theme') || 'dark';
         setTheme(cur === 'dark' ? 'light' : 'dark');
       });
 
       document.getElementById('btn-clear-sample').addEventListener('click', () => {
-        if (confirm('Kya aap sach me sample data saaf karna chahte hain?')) {
+        if (confirm('क्या आप सैंपल डेटा साफ़ करना चाहते हैं?')) {
           DBMS.clearAllData();
           document.getElementById('sample-banner').style.display = 'none';
-          showToast('Sample data saaf kar diya gaya.', 'success');
+          showToast('सैंपल डेटा साफ़ हो गया।');
         }
       });
 
+      // Dashboard Search & Filter
       document.getElementById('search-customer-input').addEventListener('input', (e) => {
         appState.searchQuery = e.target.value;
         renderDashboard();
@@ -2281,20 +2174,21 @@
         });
       });
 
+      // Customer Modals
       document.getElementById('btn-open-add-customer').addEventListener('click', openAddCustomerModal);
       document.getElementById('btn-empty-add-customer').addEventListener('click', openAddCustomerModal);
       document.getElementById('btn-edit-customer-profile').addEventListener('click', openEditCustomerModal);
       document.getElementById('btn-delete-customer').addEventListener('click', confirmDeleteCustomer);
       document.getElementById('form-customer').addEventListener('submit', handleSaveCustomer);
 
-      document.getElementById('toggle-type-credit').addEventListener('click', () => setQuickTxType('credit'));
-      document.getElementById('toggle-type-debit').addEventListener('click', () => setQuickTxType('debit'));
-      document.getElementById('form-quick-add-tx').addEventListener('submit', handleAddQuickTx);
+      // Transaction Modal & Dual Bar
+      document.getElementById('btn-open-tx-debit').addEventListener('click', () => openTransactionModal('debit'));
+      document.getElementById('btn-open-tx-credit').addEventListener('click', () => openTransactionModal('credit'));
+      document.getElementById('modal-tx-credit').addEventListener('click', () => setModalTxType('credit'));
+      document.getElementById('modal-tx-debit').addEventListener('click', () => setModalTxType('debit'));
+      document.getElementById('form-transaction').addEventListener('submit', handleSaveTransaction);
 
-      document.getElementById('modal-edit-toggle-credit').addEventListener('click', () => setEditTxType('credit'));
-      document.getElementById('modal-edit-toggle-debit').addEventListener('click', () => setEditTxType('debit'));
-      document.getElementById('form-edit-tx').addEventListener('submit', handleSaveEditTx);
-
+      // Ledger Filters & Sort
       document.getElementById('tx-table-search').addEventListener('input', (e) => {
         appState.txSearchQuery = e.target.value;
         renderCustomerAccount();
@@ -2325,33 +2219,15 @@
       document.getElementById('btn-toggle-sort').addEventListener('click', () => {
         appState.txSortAsc = !appState.txSortAsc;
         document.getElementById('sort-icon').textContent = appState.txSortAsc ? '⬆️' : '⬇️';
-        document.getElementById('sort-label').textContent = appState.txSortAsc ? 'Purana Pehle' : 'Naya Pehle';
+        document.getElementById('sort-label').textContent = appState.txSortAsc ? 'पुराना पहले' : 'नया पहले';
         renderCustomerAccount();
       });
 
+      // Exports & DBMS
       document.getElementById('btn-export-backup').addEventListener('click', exportDBMSFile);
-      document.getElementById('btn-import-backup').addEventListener('click', () => {
-        document.getElementById('import-file-input').click();
-      });
+      document.getElementById('btn-import-backup').addEventListener('click', () => document.getElementById('import-file-input').click());
       document.getElementById('import-file-input').addEventListener('change', handleImportFile);
-
-      document.getElementById('btn-open-dbms-modal').addEventListener('click', () => {
-        openModal('modal-dbms-center');
-      });
-      document.getElementById('btn-modal-save-dbms-file').addEventListener('click', exportDBMSFile);
-      document.getElementById('btn-modal-load-dbms-file').addEventListener('click', () => {
-        document.getElementById('import-file-input').click();
-      });
-      document.getElementById('btn-modal-view-audit').addEventListener('click', () => {
-        const box = document.getElementById('audit-log-container');
-        if (box.style.display === 'none') {
-          box.style.display = 'block';
-          const logs = DBMS.data.tables.audit_logs || [];
-          box.innerHTML = logs.map(l => `<div>[${new Date(l.timestamp).toLocaleTimeString()}] <strong>${l.action}:</strong> ${l.details}</div>`).join('') || '<div>No audit logs recorded yet.</div>';
-        } else {
-          box.style.display = 'none';
-        }
-      });
+      document.getElementById('btn-refresh-audit').addEventListener('click', renderDBMSView);
 
       document.getElementById('btn-export-csv').addEventListener('click', exportCustomerCSV);
       document.getElementById('btn-print-account').addEventListener('click', () => {
@@ -2359,6 +2235,7 @@
         window.print();
       });
 
+      // Delete Confirmation
       document.getElementById('btn-confirm-delete-action').addEventListener('click', () => {
         if (typeof appState.pendingDeleteAction === 'function') {
           appState.pendingDeleteAction();
@@ -2367,21 +2244,15 @@
         closeModal('modal-delete-confirm');
       });
 
+      // Modal Close Handlers
       document.querySelectorAll('[data-close-modal]').forEach(b => {
-        b.addEventListener('click', (e) => {
-          const backdrop = e.target.closest('.modal-backdrop');
-          if (backdrop) backdrop.classList.remove('open');
-        });
+        b.addEventListener('click', (e) => e.target.closest('.modal-backdrop')?.classList.remove('open'));
       });
       document.querySelectorAll('.modal-backdrop').forEach(m => {
-        m.addEventListener('click', (e) => {
-          if (e.target === m) m.classList.remove('open');
-        });
+        m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('open'); });
       });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
-        }
+        if (e.key === 'Escape') document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
       });
     });
   </script>
