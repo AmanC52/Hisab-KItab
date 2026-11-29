@@ -108,13 +108,14 @@
           }
         }
 
-        this.seedSampleData();
+        this.data = JSON.parse(JSON.stringify(DEFAULT_SCHEMA));
+        this.saveToDisk();
         this.isInitialized = true;
-        this.logAudit('DB_SEED', 'Fresh database initialized with sample customer records');
+        this.logAudit('DB_INIT_CLEAN', 'Fresh empty database initialized');
         return true;
       } catch (err) {
         console.error('[DBMS Init Error]', err);
-        this.seedSampleData();
+        this.data = JSON.parse(JSON.stringify(DEFAULT_SCHEMA));
         this.isInitialized = true;
         return false;
       }
